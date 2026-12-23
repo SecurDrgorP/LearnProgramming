@@ -1,0 +1,15 @@
+# Made by programs, not part of the course
+__pycache__/
+*.pyc
+.venv/
+venv/
+.~lock.*#
+~$*
+.DS_Store
+Thumbs.db
+.env
+
+# The teacher's calendar stays on this computer
+/Website/calendar.html
+/Website/assets/calendar.js
+/Website/assets/local.js

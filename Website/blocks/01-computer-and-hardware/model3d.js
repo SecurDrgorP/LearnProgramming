@@ -1,0 +1,97 @@
+/* 3D model of block 1: a full computer that you can take apart */
+(function () { 'use strict';
+var DARK = 0x2a3346, STEEL = 0x9aa5b8, GREEN = 0x1f6b4f, GOLD = 0xd9a93b, BLACK = 0x171d2b;
+window.SCENE3D = {
+  title: ['The full computer', 'L’ordinateur complet', 'الحاسوب الكامل'],
+  intro: ['A real desktop computer with all its parts. Turn it, zoom in, take it apart with the slider, and click each part to learn its name and its role.', 'Un vrai ordinateur de bureau avec toutes ses pièces. Tourne-le, zoome, démonte-le avec le curseur, et clique sur chaque pièce pour connaître son nom et son rôle.', 'حاسوب مكتبي حقيقي بكل أجزائه. أدره وكبّره وفكّكه بواسطة شريط التمرير، وانقر على كل جزء لتعرف اسمه ودوره.'],
+  color: '#2f6fdb', view: { t: 0.32, p: 1.2, r: 15.5, at: [1.0, 2.1, 0] }, apart: true, power: true, names: false,
+  parts: [
+    PART(['Case', 'Boîtier', 'الهيكل'],
+      ['The metal box around the computer. It is the “house” of all the parts.', 'La boîte en métal autour de l’ordinateur. C’est la « maison » de toutes les pièces.', 'الصندوق المعدني الذي يحيط بالحاسوب. إنه «بيت» كل الأجزاء.'],
+      ['It holds the parts in place and protects them from dust and shocks. The button on it switches the computer on.', 'Il tient les pièces en place et les protège de la poussière et des chocs. Son bouton allume l’ordinateur.', 'يثبّت الأجزاء في أماكنها ويحميها من الغبار والصدمات. والزر الموجود عليه يشغّل الحاسوب.'],
+      function (k) {
+        k.box(4.7, 0.14, 2.3, DARK, 0, 0.2, 0); k.box(4.7, 0.14, 2.3, DARK, 0, 5.1, 0); k.box(4.7, 4.8, 0.1, 0x37425a, 0, 2.65, -1.12); k.box(0.12, 4.8, 2.3, DARK, -2.3, 2.65, 0); k.box(0.12, 4.8, 2.3, DARK, 2.3, 2.65, 0);
+        [[-2, 0.8], [2, 0.8], [-2, -0.8], [2, -0.8]].forEach(function (f) { k.cyl(0.16, 0.14, BLACK, f[0], 0.07, f[1]); });
+        for (var i = 0; i < 9; i++) k.box(0.03, 0.05, 1.5, 0x55627d, 2.38, 2.2 + i * 0.22, 0);
+        k.cyl(0.13, 0.06, 0x4aa3ff, 2.0, 5.2, 0.6); k.box(0.34, 0.03, 0.12, BLACK, 1.5, 5.19, 0.6);
+      }, [-3.2, 0, 0], [0, 0, -1.6], { s: [1, 2] }),
+    PART(['Side window', 'Vitre latérale', 'النافذة الجانبية'],
+      ['A cover made of glass or metal. Here it is glass, so you can look inside.', 'Un panneau en verre ou en métal. Ici il est en verre, pour voir l’intérieur.', 'غطاء من الزجاج أو المعدن. وهو هنا من الزجاج لترى ما في الداخل.'],
+      ['It closes the case. Before you open a real computer, always switch it off and unplug it.', 'Elle ferme le boîtier. Avant d’ouvrir un vrai ordinateur, éteins-le et débranche-le toujours.', 'تغلق الهيكل. قبل أن تفتح حاسوبًا حقيقيًا، أطفئه وافصله عن الكهرباء دائمًا.'],
+      function (k) { k.box(4.6, 4.7, 0.05, 0xa9cdf5, 0, 0, 0, { o: 0.2 }); [[-2.1, 2.15], [2.1, 2.15], [-2.1, -2.15], [2.1, -2.15]].forEach(function (c) { k.cyl(0.09, 0.09, STEEL, c[0], c[1], 0.02, { ax: 'z', m: 1 }); }); }, [-3.2, 2.65, 1.15], [0, 0, 4.6], { s: [2], glass: true }),
+    PART(['Motherboard', 'Carte mère', 'اللوحة الأم'],
+      ['The biggest electronic board. All the other parts are plugged into it.', 'La plus grande carte électronique. Toutes les autres pièces se branchent dessus.', 'أكبر لوحة إلكترونية. كل الأجزاء الأخرى توصل بها.'],
+      ['It connects the parts so that they can talk to each other, like the roads of a city.', 'Elle relie les pièces pour qu’elles se parlent, comme les routes d’une ville.', 'تربط الأجزاء بعضها ببعض لتتواصل، مثل طرق المدينة.'],
+      function (k) {
+        k.box(3.1, 3.5, 0.08, GREEN, 0, 0, 0); k.box(0.9, 0.9, 0.06, 0xd8d2c2, -0.25, 0.6, 0.06); k.box(0.07, 1.5, 0.1, BLACK, 0.68, 0.6, 0.08); k.box(0.07, 1.5, 0.1, BLACK, 0.9, 0.6, 0.08);
+        k.box(1.9, 0.1, 0.1, BLACK, -0.35, -0.72, 0.08); k.box(1.9, 0.1, 0.1, BLACK, -0.35, -1.2, 0.08); k.box(0.7, 0.7, 0.1, 0x5b6a85, 0.95, -1.05, 0.08); k.box(0.35, 1.1, 0.4, STEEL, -1.4, 1.0, 0.2, { m: 1 });
+        for (var i = 0; i < 6; i++) { k.cyl(0.07, 0.16, 0x7f8ba3, -0.85 + i * 0.22, 1.4, 0.12, { ax: 'z', m: 1 }); k.box(0.9, 0.015, 0.01, GOLD, 0.75, -0.25 - i * 0.05, 0.05); }
+        k.box(0.16, 0.8, 0.16, 0xe9e5db, 1.35, 0.6, 0.1); k.cyl(0.16, 0.05, 0xcfd6e2, 0.35, -1.45, 0.08, { ax: 'z', m: 1 });
+      }, [-3.65, 3.15, -0.98], [0, 0, 0.6], { s: [2] }),
+    PART(['Processor (CPU)', 'Processeur (CPU)', 'المعالج (CPU)'],
+      ['A small square chip, the “brain” that follows instructions one after another.', 'Une petite puce carrée, le « cerveau » qui suit les instructions une par une.', 'شريحة مربعة صغيرة، وهي «الدماغ» الذي ينفذ التعليمات واحدة بعد أخرى.'],
+      ['It does all the calculations: billions of small steps each second. When you open an app, it does the work.', 'Il fait tous les calculs : des milliards de petites étapes par seconde. Quand tu ouvres une application, c’est lui qui travaille.', 'يقوم بكل الحسابات: مليارات الخطوات الصغيرة في الثانية. عندما تفتح تطبيقًا، فهو من يقوم بالعمل.'],
+      function (k) { k.box(0.74, 0.74, 0.06, 0x2c7a55, 0, 0, 0); k.box(0.56, 0.56, 0.08, 0xcdd4df, 0, 0, 0.05, { m: 1 }); k.txt('CPU', 0.46, 0.26, 0, 0, 0.1, { fg: '#344057' }); for (var i = 0; i < 7; i++) { k.box(0.04, 0.05, 0.02, GOLD, -0.27 + i * 0.09, 0.33, 0.035); k.box(0.04, 0.05, 0.02, GOLD, -0.27 + i * 0.09, -0.33, 0.035); } }, [-3.9, 3.75, -0.84], [-0.4, 0.6, 2.4], { s: [1, 2, 3] }),
+    PART(['CPU cooler', 'Ventirad (refroidisseur)', 'مبرّد المعالج'],
+      ['Metal plates with a fan, placed on the processor.', 'Des lames de métal avec un ventilateur, posées sur le processeur.', 'صفائح معدنية مع مروحة، توضع فوق المعالج.'],
+      ['The processor gets hot when it works. The cooler takes the heat away, so the computer does not slow down or stop.', 'Le processeur chauffe quand il travaille. Le ventirad enlève la chaleur, pour que l’ordinateur ne ralentisse pas et ne s’arrête pas.', 'يسخن المعالج عندما يعمل. يُبعد المبرّد الحرارة حتى لا يبطؤ الحاسوب ولا يتوقف.'],
+      function (k) { for (var i = 0; i < 9; i++) k.box(1.0, 0.035, 0.42, 0xc3ccd9, 0, -0.44 + i * 0.11, 0, { m: 1 }); k.cyl(0.05, 0.95, 0xc77b4a, -0.3, 0, 0, { m: 1 }); k.cyl(0.05, 0.95, 0xc77b4a, 0.3, 0, 0, { m: 1 }); k.fan(0.47, 0, 0, 0.29, 'z', 0x4aa3ff); }, [-3.9, 3.75, -0.5], [-0.4, 0.9, 4.2], { s: [2] }),
+    PART(['Memory (RAM)', 'Mémoire vive (RAM)', 'الذاكرة (RAM)'],
+      ['Thin sticks with memory chips. RAM is the “work table” of the computer.', 'De fines barrettes avec des puces de mémoire. La RAM est la « table de travail » de l’ordinateur.', 'شرائح رقيقة عليها رقاقات ذاكرة. الذاكرة RAM هي «طاولة العمل» في الحاسوب.'],
+      ['It holds what is open now: your browser tabs, your game, your text. It is very fast, but it is emptied when the power goes off.', 'Elle garde ce qui est ouvert maintenant : tes onglets, ton jeu, ton texte. Elle est très rapide, mais elle se vide quand le courant s’arrête.', 'تحتفظ بما هو مفتوح الآن: صفحات المتصفح واللعبة والنص. إنها سريعة جدًا، لكنها تُفرَغ عند انقطاع الكهرباء.'],
+      function (k) { [0, 0.24].forEach(function (x) { k.box(0.06, 1.5, 0.5, 0x1f7a5c, x, 0, 0); for (var i = 0; i < 5; i++) { k.box(0.05, 0.2, 0.26, BLACK, x + 0.045, -0.56 + i * 0.28, 0.04); k.box(0.05, 0.2, 0.26, BLACK, x - 0.045, -0.56 + i * 0.28, 0.04); } k.box(0.065, 1.4, 0.05, GOLD, x, 0, -0.24); k.box(0.1, 1.5, 0.06, 0xf2a93b, x, 0, 0.26); }); }, [-2.97, 3.75, -0.6], [0.7, 0.6, 2.8], { s: [2, 3] }),
+    PART(['Graphics card (GPU)', 'Carte graphique (GPU)', 'بطاقة الرسوميات (GPU)'],
+      ['A card with its own processor and fans, made for pictures.', 'Une carte avec son propre processeur et ses ventilateurs, faite pour les images.', 'بطاقة لها معالجها ومراوحها الخاصة، صُنعت من أجل الصور.'],
+      ['It draws what you see on the screen: videos, games, 3D like this one. Many computers have a small GPU inside the processor instead.', 'Elle dessine ce que tu vois à l’écran : vidéos, jeux, 3D comme ici. Beaucoup d’ordinateurs ont plutôt un petit GPU dans le processeur.', 'ترسم ما تراه على الشاشة: الفيديو والألعاب والمجسمات مثل هذا. وفي حواسيب كثيرة يوجد GPU صغير داخل المعالج بدلًا منها.'],
+      function (k) { k.box(2.8, 0.8, 0.42, 0x3a4560, 0, 0, 0); k.box(2.8, 0.06, 0.46, 0xc2413b, 0, 0.42, 0); k.fan(0.33, -0.75, 0, 0.24, 'z', 0xc2413b); k.fan(0.33, 0.1, 0, 0.24, 'z', 0xc2413b); k.txt('GPU', 0.6, 0.34, 0.95, 0, 0.22, {}); k.box(0.05, 1.0, 0.55, STEEL, -1.42, 0, 0, { m: 1 }); k.box(1.6, 0.07, 0.06, GOLD, -0.2, -0.1, -0.24); }, [-3.75, 2.3, -0.42], [0, -0.7, 3.4], { s: [2] }),
+    PART(['Fast disk (SSD)', 'Disque rapide (SSD)', 'القرص السريع (SSD)'],
+      ['A storage part without moving pieces. It is the “cupboard” of the computer.', 'Un stockage sans pièce qui bouge. C’est le « placard » de l’ordinateur.', 'وحدة تخزين بلا أجزاء متحركة. إنها «خزانة» الحاسوب.'],
+      ['It keeps the system, your programs, photos and files, even without power. The computer starts quickly with it.', 'Il garde le système, tes programmes, tes photos et tes fichiers, même sans courant. Avec lui, l’ordinateur démarre vite.', 'يحفظ النظام والبرامج والصور والملفات حتى من دون كهرباء. وبفضله يبدأ الحاسوب بسرعة.'],
+      function (k) { k.box(1.15, 0.3, 0.05, 0x15604a, 0, 0, 0); k.box(0.3, 0.2, 0.05, BLACK, -0.3, 0, 0.045); k.box(0.3, 0.2, 0.05, BLACK, 0.05, 0, 0.045); k.box(0.16, 0.16, 0.05, 0x7f8ba3, 0.36, 0, 0.045); k.box(0.05, 0.26, 0.055, GOLD, -0.56, 0, 0); k.cyl(0.05, 0.05, STEEL, 0.54, 0, 0.03, { ax: 'z', m: 1 }); }, [-2.75, 2.88, -0.88], [1.5, -0.5, 2.0], { s: [1, 2, 3, 4] }),
+    PART(['Hard disk (HDD)', 'Disque dur (HDD)', 'القرص الصلب (HDD)'],
+      ['An older kind of storage: a disc turns inside, and a small arm reads it.', 'Un stockage plus ancien : un disque tourne à l’intérieur et un petit bras le lit.', 'نوع أقدم من التخزين: قرص يدور في الداخل وذراع صغيرة تقرؤه.'],
+      ['It keeps a lot of data for a low price, for example a film collection or a backup. It is slower than an SSD and does not like shocks.', 'Il garde beaucoup de données pour un petit prix, par exemple une collection de films ou une sauvegarde. Il est plus lent qu’un SSD et n’aime pas les chocs.', 'يحفظ بيانات كثيرة بثمن قليل، مثل مجموعة أفلام أو نسخة احتياطية. وهو أبطأ من SSD ويتأثر بالصدمات.'],
+      function (k) { k.box(1.3, 0.3, 1.5, 0x8b96aa, 0, 0, 0, { m: 1 }); k.cyl(0.52, 0.05, 0xe4e9f1, -0.05, 0.18, 0.12, { m: 1 }); k.cyl(0.13, 0.08, 0x5b6472, -0.05, 0.2, 0.12, { m: 1 }); k.box(0.09, 0.05, 0.85, 0x344057, 0.36, 0.23, -0.22, { ry: 0.45 }); k.cyl(0.14, 0.1, 0x344057, 0.5, 0.22, -0.55); }, [-1.75, 0.6, 0.1], [0.5, 0, 3.4], { s: [1, 2, 4] }),
+    PART(['Power supply', 'Alimentation', 'مزوّد الطاقة'],
+      ['A metal box with a fan and many cables, connected to the wall socket.', 'Une boîte en métal avec un ventilateur et des câbles, reliée à la prise du mur.', 'علبة معدنية فيها مروحة وأسلاك، موصولة بمقبس الحائط.'],
+      ['It turns the strong electricity of the wall into the low, safe electricity that each part needs. Never open it.', 'Elle transforme le courant fort de la prise en courant faible, adapté à chaque pièce. Ne l’ouvre jamais.', 'يحوّل كهرباء المقبس القوية إلى كهرباء منخفضة تناسب كل جزء. لا تفتحه أبدًا.'],
+      function (k) { k.box(1.75, 1.0, 1.75, 0x4b566d, 0, 0, 0); k.fan(0.4, 0, 0, 0.92, 'z', 0x5b6472); k.box(0.05, 0.4, 0.5, BLACK, -0.9, 0, 0.3); [0xf2a93b, 0xc2413b, 0x171d2b, 0x171d2b].forEach(function (c, i) { k.tube([[0.85, 0.2, -0.5 + i * 0.09], [1.25, 0.5, -0.55 + i * 0.09], [1.75, 1.6, -0.72 + i * 0.07], [2.3, 2.9, -0.74 + i * 0.05]], 0.035, c); }); }, [-4.5, 0.82, 0], [-1.8, 0, 2.4], { s: [2] }),
+    PART(['Case fan', 'Ventilateur du boîtier', 'مروحة الهيكل'],
+      ['A fan at the front of the case.', 'Un ventilateur à l’avant du boîtier.', 'مروحة في مقدمة الهيكل.'],
+      ['It brings cool air in and pushes warm air out. If it is full of dust, the computer gets hot and noisy.', 'Il fait entrer l’air frais et sortir l’air chaud. S’il est plein de poussière, l’ordinateur chauffe et fait du bruit.', 'تُدخل الهواء البارد وتُخرج الهواء الساخن. إذا امتلأت بالغبار، يسخن الحاسوب ويصبح صوته مزعجًا.'],
+      function (k) { k.fan(0.78, 0, 0, 0, 'x', 0x7a4fd0); [[0.72, 0.72], [-0.72, 0.72], [0.72, -0.72], [-0.72, -0.72]].forEach(function (c) { k.box(0.16, 0.24, 0.24, DARK, 0, c[0], c[1]); }); }, [-1.2, 3.4, 0], [0.3, 0.8, 3.0], { s: [2] }),
+    PART(['Screen (monitor)', 'Écran (moniteur)', 'الشاشة'],
+      ['A panel made of millions of tiny coloured points called pixels.', 'Un panneau fait de millions de petits points de couleur, les pixels.', 'لوحة مكونة من ملايين النقاط الملونة الصغيرة التي تسمى بكسل.'],
+      ['It is an output device: it shows you the result. The screen is not the computer. The work is done in the box.', 'C’est un appareil de sortie : il te montre le résultat. L’écran n’est pas l’ordinateur. Le travail se fait dans le boîtier.', 'جهاز إخراج: يعرض لك النتيجة. الشاشة ليست هي الحاسوب، فالعمل يتم داخل الهيكل.'],
+      function (k) { k.box(4.3, 2.6, 0.16, BLACK, 0, 2.55, 0); k.box(4.06, 2.34, 0.02, 0x2b3a57, 0, 2.57, 0.085); k.txt('>>> print("Hello")\nHello', 4.0, 2.3, 0, 2.57, 0.11, { bg: '#1d3b6e', fg: '#ffffff', mono: 1, left: 1, lit: 1 }); k.box(0.36, 1.3, 0.14, 0x5b6472, 0, 0.8, -0.2); k.box(1.7, 0.1, 1.0, 0x5b6472, 0, 0.06, -0.15); }, [2.2, 0, -0.9], [1.6, 0, -0.6], { s: [1, 6] }),
+    PART(['Webcam and microphone', 'Webcam et micro', 'الكاميرا والميكروفون'],
+      ['A small camera with a microphone, on top of the screen.', 'Une petite caméra avec un micro, posée sur l’écran.', 'كاميرا صغيرة مع ميكروفون فوق الشاشة.'],
+      ['It is an input device: your face and your voice go into the computer, for example in a video call.', 'C’est un appareil d’entrée : ton visage et ta voix entrent dans l’ordinateur, par exemple pendant un appel vidéo.', 'جهاز إدخال: يدخل وجهك وصوتك إلى الحاسوب، مثلًا في مكالمة فيديو.'],
+      function (k) { k.box(0.95, 0.28, 0.26, 0x2b3448, 0, 0.16, 0); k.cyl(0.13, 0.1, 0x0e1420, 0, 0.16, 0.15, { ax: 'z' }); k.ball(0.07, 0x4aa3ff, 0, 0.16, 0.18); k.box(0.3, 0.12, 0.34, 0x5b6472, 0, 0, -0.02); k.cyl(0.03, 0.03, 0x1b9f5a, 0.32, 0.16, 0.14, { ax: 'z' }); }, [2.2, 3.9, -0.85], [1.6, 0.9, -0.3], { s: [1, 5] }),
+    PART(['Keyboard', 'Clavier', 'لوحة المفاتيح'],
+      ['A board with keys for letters, numbers and orders.', 'Une planche avec des touches pour les lettres, les chiffres et les ordres.', 'لوحة بها أزرار للحروف والأرقام والأوامر.'],
+      ['It is an input device: each key you press sends a number to the computer. You will write your code with it.', 'C’est un appareil d’entrée : chaque touche envoie un nombre à l’ordinateur. Tu vas écrire ton code avec lui.', 'جهاز إدخال: كل زر تضغط عليه يرسل عددًا إلى الحاسوب. بها ستكتب شفرتك.'],
+      function (k) { k.box(3.4, 0.14, 1.2, 0x37425a, 0, 0.1, 0); for (var r = 0; r < 4; r++) for (var c = 0; c < 12; c++) k.box(0.22, 0.09, 0.2, r === 1 && c === 11 ? 0xf2a93b : 0xf1f4f9, -1.46 + c * 0.265, 0.2, -0.4 + r * 0.24); k.box(1.4, 0.09, 0.16, 0xf1f4f9, 0, 0.2, 0.5); }, [2.0, 0, 1.9], [1.2, 0, 1.6], { s: [1, 6] }),
+    PART(['Mouse', 'Souris', 'الفأرة'],
+      ['A small object that you move with your hand. It has two buttons and a wheel.', 'Un petit objet que tu déplaces avec la main. Il a deux boutons et une molette.', 'أداة صغيرة تحركها بيدك، لها زران وعجلة.'],
+      ['It is an input device: it moves the arrow on the screen, so you can point, click and choose.', 'C’est un appareil d’entrée : elle déplace la flèche à l’écran pour montrer, cliquer et choisir.', 'جهاز إدخال: تحرّك السهم على الشاشة لتشير وتنقر وتختار.'],
+      function (k) { var b = k.ball(0.42, 0x37425a, 0, 0.12, 0); b.scale.set(0.8, 0.6, 1.2); k.box(0.03, 0.08, 0.42, BLACK, 0, 0.36, -0.24, { rx: -0.35 }); k.cyl(0.09, 0.09, 0xf2a93b, 0, 0.35, -0.22, { ax: 'x' }); k.tube([[0, 0.12, -0.48], [0.1, 0.05, -0.9], [-0.1, 0.05, -1.4], [-0.5, 0.05, -1.9]], 0.03, BLACK); }, [4.5, 0, 1.9], [1.8, 0, 1.6], { s: [1] }),
+    PART(['Speaker', 'Haut-parleur', 'مكبّر الصوت'],
+      ['A box with a skin inside that shakes the air. That is sound.', 'Une boîte avec une membrane qui fait bouger l’air. C’est cela, le son.', 'علبة بداخلها غشاء يهز الهواء. هذا هو الصوت.'],
+      ['It is an output device: it turns the numbers of the computer into music or a voice.', 'C’est un appareil de sortie : il transforme les nombres de l’ordinateur en musique ou en voix.', 'جهاز إخراج: يحوّل أعداد الحاسوب إلى موسيقى أو صوت.'],
+      function (k) { k.box(0.95, 1.7, 0.85, 0x2b3448, 0, 0.86, 0); k.cyl(0.33, 0.06, 0x5b6472, 0, 0.62, 0.43, { ax: 'z' }); k.cyl(0.2, 0.08, 0x0e1420, 0, 0.62, 0.45, { ax: 'z' }); k.ring(0.33, 0.035, 0xc3ccd9, 0, 0.62, 0.46); k.cyl(0.16, 0.07, 0x5b6472, 0, 1.28, 0.43, { ax: 'z' }); k.ring(0.16, 0.025, 0xc3ccd9, 0, 1.28, 0.46); }, [5.3, 0, -0.7], [2.2, 0, -0.3], { s: [1, 2] }),
+    PART(['USB stick', 'Clé USB', 'مفتاح USB'],
+      ['A small storage that fits in your pocket.', 'Un petit stockage qui tient dans la poche.', 'وحدة تخزين صغيرة توضع في الجيب.'],
+      ['It carries files from one computer to another, like your homework. Do not plug in a stick that you found: it can be dangerous.', 'Elle transporte des fichiers d’un ordinateur à un autre, comme tes devoirs. Ne branche pas une clé trouvée : elle peut être dangereuse.', 'ينقل الملفات من حاسوب إلى آخر، مثل واجباتك. لا توصل مفتاحًا وجدته في الطريق، فقد يكون خطيرًا.'],
+      function (k) { k.box(0.75, 0.16, 0.34, 0xc2413b, 0, 0.12, 0); k.box(0.3, 0.12, 0.26, 0xd4dae4, 0.5, 0.12, 0, { m: 1 }); k.box(0.07, 0.02, 0.05, BLACK, 0.52, 0.19, 0.06); k.box(0.07, 0.02, 0.05, BLACK, 0.52, 0.19, -0.06); k.ring(0.09, 0.025, STEEL, -0.45, 0.12, 0, { rx: Math.PI / 2 }); }, [-0.3, 0, 2.3], [0.2, 0, 1.8], { s: [1, 4] }),
+    PART(['Router (internet box)', 'Routeur (box internet)', 'الموجّه (Router)'],
+      ['The box with antennas that connects your home to the internet.', 'La boîte avec des antennes qui relie ta maison à internet.', 'العلبة ذات الهوائيات التي تربط بيتك بالإنترنت.'],
+      ['It sends the messages of your computer and phone out to the internet and brings the answers back, by cable or Wi-Fi.', 'Il envoie les messages de ton ordinateur et de ton téléphone vers internet et rapporte les réponses, par câble ou par Wi-Fi.', 'يرسل رسائل حاسوبك وهاتفك إلى الإنترنت ويعيد الأجوبة، عبر سلك أو Wi-Fi.'],
+      function (k) { k.box(1.5, 0.26, 0.9, 0xf1f4f9, 0, 0.18, 0); [-0.6, 0, 0.6].forEach(function (x) { k.cyl(0.05, 1.2, 0x37425a, x, 0.9, -0.4, { rz: -x * 0.35 }); }); for (var i = 0; i < 4; i++) k.cyl(0.04, 0.03, i === 3 ? 0xf2a93b : 0x1b9f5a, -0.4 + i * 0.22, 0.2, 0.46, { ax: 'z' }); }, [6.7, 0, 2.0], [2.4, 0, 1.4], { s: [5] }),
+    PART(['Printer', 'Imprimante', 'الطابعة'],
+      ['A machine that puts text and pictures on paper.', 'Une machine qui met du texte et des images sur du papier.', 'آلة تضع النصوص والصور على الورق.'],
+      ['It is an output device: a ticket, a contract or a photo leaves the computer and arrives in your hand.', 'C’est un appareil de sortie : un ticket, un contrat ou une photo quitte l’ordinateur et arrive dans ta main.', 'جهاز إخراج: تخرج التذكرة أو العقد أو الصورة من الحاسوب لتصل إلى يدك.'],
+      function (k) { k.box(1.9, 0.8, 1.3, 0xe4e9f1, 0, 0.45, 0); k.box(1.9, 0.12, 1.3, 0x37425a, 0, 0.9, 0); k.box(1.2, 0.9, 0.04, 0xffffff, 0, 1.3, -0.45, { rx: -0.25 }); k.box(1.4, 0.14, 0.05, BLACK, 0, 0.45, 0.65); k.box(1.2, 0.03, 0.8, 0xffffff, 0, 0.36, 0.95, { rx: 0.12 }); for (var i = 0; i < 3; i++) k.box(0.8 - i * 0.15, 0.01, 0.05, 0x5b6472, -0.1 - i * 0.07, 0.35 - i * 0.02, 1.02 + i * 0.12, { rx: 0.12 }); k.cyl(0.06, 0.04, 0x1b9f5a, 0.7, 0.97, 0.45); }, [7.3, 0, -0.7], [2.8, 0, -0.2], { s: [1] })
+  ]
+};
+})();

@@ -11,5 +11,5 @@
 [dir=rtl] body{font-family:"Segoe UI","Noto Sans Arabic","Noto Naskh Arabic",Tahoma,Arial,sans-serif;line-height:1.65}
 [dir=rtl] .screen,[dir=rtl] .tracecode,[dir=rtl] textarea.code,[dir=rtl] .var b,[dir=rtl] .node.wide code,[dir=rtl] .obj code,[dir=rtl] .lamps,[dir=rtl] .cells,[dir=rtl] .bars,[dir=rtl] .range{direction:ltr;text-align:left}
 [dir=rtl] .screen.told,[dir=rtl] .screen.words3,[dir=rtl] .term{direction:rtl;text-align:right;font-family:"Segoe UI","Noto Sans Arabic",Tahoma,Arial,sans-serif}
-[dir=rtl] .side button,[dir=rtl] .day,[dir=rtl] .opt,[dir=rtl] .calform{text-align:right}[dir=rtl] .ideas li{padding:18px 78px 18px 22px}[dir=rtl] .ideas li:before{left:auto;right:20px}[dir=rtl] .bin ul{padding-left:0;padding-right:20px}[dir=rtl] .chosen{padding-left:0;padding-right:30px}[dir=rtl] .flow>.arr{transform:scaleX(-1)}[dir=rtl] .file .emo{margin-right:0;margin-left:8px}
+[dir=rtl] .side button,[dir=rtl] .opt{text-align:right}[dir=rtl] .ideas li{padding:18px 78px 18px 22px}[dir=rtl] .ideas li:before{left:auto;right:20px}[dir=rtl] .bin ul{padding-left:0;padding-right:20px}[dir=rtl] .chosen{padding-left:0;padding-right:30px}[dir=rtl] .flow>.arr{transform:scaleX(-1)}[dir=rtl] .file .emo{margin-right:0;margin-left:8px}
 @media(max-width:1000px){.s3main{grid-template-columns:minmax(0,1fr)}.s3side{max-height:none}.s3view{height:52vh}}

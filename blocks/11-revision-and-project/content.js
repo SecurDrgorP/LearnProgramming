@@ -5,7 +5,7 @@ window.BLOCK = {
  "folder": "11-revision-and-project",
  "color": "#925312",
  "pdf": "Block-11-revision-and-project.pdf",
- "can": "Present a project that they can explain line by line.",
+ "can": "Finish a project that you can explain line by line.",
  "why": "Time to repair, finish and be proud.",
  "sessions": [
   {
@@ -16,16 +16,16 @@ window.BLOCK = {
    "teach": [
     "Algorithms, conditions, loops",
     "Functions and lists",
-    "Students choose the hard topics"
+    "Choose your own hard topics"
    ],
    "lang": "Python",
    "example": "words = [\"sun\", \"sea\", \"sand\"]\n\nfor w in words:\n    if len(w) == 3:\n        print(w.upper())\n\n# What does it print? Why?",
    "output": "SUN\nSEA",
-   "practise": "Stations: each table repairs one topic. Change table every 15 minutes.",
-   "homework": "Redo one exercise that was hard.",
+   "practise": "Choose three topics that were hard. For each one: read it again, predict an example, then write a small program.",
+   "more": "Redo one exercise that was hard.",
    "ask": "Which session was the hardest for you?",
-   "extra": "Strong students lead a table.",
-   "mistake": "Repeating the lecture. Let students practise.",
+   "extra": "Explain one topic aloud, as if to a friend.",
+   "mistake": "Only reading again. You remember what you write yourself.",
    "quiz": [
     [
      "What does \"sun\".upper() give?",
@@ -164,8 +164,8 @@ window.BLOCK = {
    "lang": "The same loop",
    "example": "Python  for i in range(3):\n            print(i)\nJS      for (let i=0; i<3; i++)\n            console.log(i);\nJava    for (int i=0; i<3; i++)\n            System.out.println(i);\nC++     for (int i=0; i<3; i++)\n            cout << i << endl;",
    "output": "",
-   "practise": "Bug hunt in teams: one broken program in each language.",
-   "homework": "Prepare a list of what is missing in your project.",
+   "practise": "Bug hunt: repair one broken program in each language.",
+   "more": "Prepare a list of what is missing in your project.",
    "ask": "What does upper() do?",
    "extra": "Translate a small Python program into Java.",
    "mistake": "Asking for perfect memory. Reading and looking up is fine.",
@@ -206,19 +206,19 @@ window.BLOCK = {
   },
   {
    "n": 51,
-   "title": "Finish the final projects",
+   "title": "Finish your project",
    "icon": "🛠️",
    "picture": "Check the car before the long trip.",
    "teach": [
     "Repair first, no new features",
     "Test with a friend",
-    "Prepare 5 minutes of talk"
+    "Prepare a short demo"
    ],
    "lang": "Final check",
    "example": "[ ] It starts without errors\n[ ] Another person can use it\n[ ] Wrong input does not break it\n[ ] It is saved (Git or USB)\n[ ] I can explain every part",
    "output": "",
-   "practise": "Work on your project, then rehearse with a partner.",
-   "homework": "Rehearse at home with a watch: 5 minutes.",
+   "practise": "Work on your project, then show it aloud once, as if someone were watching.",
+   "more": "Do your demo again with a watch: 5 minutes.",
    "ask": "What is still missing in your project?",
    "extra": "Record a short demo video as a backup.",
    "mistake": "Adding a big feature on the last day.",
@@ -270,22 +270,22 @@ window.BLOCK = {
   },
   {
    "n": 52,
-   "title": "Final presentations",
+   "title": "Show your project",
    "icon": "🎓",
    "picture": "Opening night: show what you built.",
    "teach": [
-    "5 minutes for each student",
+    "Five minutes are enough",
     "Show, explain one piece of code, say what was hard",
-    "Certificates and next steps"
+    "Choose your next step"
    ],
    "lang": "Your 5 minutes",
    "example": "1 min  the problem and who it is for\n2 min  live demonstration\n1 min  one piece of code, explained\n1 min  what was hard, what is next",
    "output": "",
-   "practise": "Present, answer one question, and applaud everyone.",
-   "homework": "Choose one thing to build next month.",
-   "ask": "Who wants to start?",
-   "extra": "Ask a good question to another student.",
-   "mistake": "Letting the first speakers use too much time.",
+   "practise": "Show your project to a friend or your family, or record a video. Ask for one question and one idea.",
+   "more": "Choose one thing to build next month.",
+   "ask": "What will you show first?",
+   "extra": "Put your project on GitHub with a short README.",
+   "mistake": "Starting with the code. Show the app working first.",
    "quiz": [
     [
      "How long is your talk?",
@@ -324,8 +324,7 @@ window.BLOCK = {
      "means": "What was good, what can be better",
      "img": "s52-3.png"
     }
-   ],
-   "note": "With 5 minutes each, 2 hours is enough for about 18 students. With more, use session 51 too."
+   ]
   }
  ]
 };

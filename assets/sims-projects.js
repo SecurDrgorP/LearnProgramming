@@ -10,7 +10,7 @@ S.objects = function (box) {
     clear(P); if (!list.length) add(P, h('em', {}, 'No object yet. A plan alone is not a house.'));
     list.forEach(function (s) { add(P, h('div', { class: 'obj' }, h('b', {}, '🏠 Student'), h('code', {}, 'name = "' + s[0] + '"'), h('code', {}, 'mark = ' + s[1]), btn('passed()', function () { msg.textContent = s[0] + ' looks at the mark in this object, ' + s[1] + ', and returns ' + (s[1] >= 10) + '.'; }, 'small'))); });
   }
-  add(box, [h('div', { class: 'split' }, h('div', {}, h('b', {}, '📐 The class: one plan'), h('pre', { class: 'screen' }, 'class Student {\n  String name;\n  int mark;\n  boolean passed() {\n    return mark >= 10;\n  }\n}')), h('div', {}, h('b', {}, 'The objects: many houses'), P)), h('div', { class: 'controls' }, h('label', { class: 'field' }, 'name', nm), h('label', { class: 'field' }, 'mark', mk), btn('new Student(…)', function () { if (list.length > 5) { msg.textContent = 'Six students are enough here.'; return; } list.push([nm.value || 'Nobody', parseInt(mk.value, 10) || 0]); msg.textContent = 'new built an object. The plan did not change.'; draw(); })), msg]); draw();
+  add(box, [h('div', { class: 'split' }, h('div', {}, h('b', {}, '📐 The class: one plan'), h('pre', { class: 'screen' }, 'class Student {\n  String name;\n  int mark;\n  boolean passed() {\n    return mark >= 10;\n  }\n}')), h('div', {}, h('b', {}, 'The objects: many houses'), P)), h('div', { class: 'controls' }, h('label', { class: 'field' }, 'name', nm), h('label', { class: 'field' }, 'mark', mk), btn('new Student(…)', function () { if (list.length > 5) { msg.textContent = 'Six objects are enough here.'; return; } list.push([nm.value || 'Nobody', parseInt(mk.value, 10) || 0]); msg.textContent = 'new built an object. The plan did not change.'; draw(); })), msg]); draw();
 };
 S.bank = function (box) {
   var b = 100, msg = say('The money box is private. Try each button.'), B = h('p', { class: 'result' }), f = h('input', { type: 'number', value: 50 });
@@ -102,6 +102,6 @@ S.talk = function (box) {
   var go = btn('Start', function () { if (t) { stop(); return; } if (left <= 0) left = 300; go.textContent = 'Pause'; t = setInterval(function () { left--; draw(); if (left <= 0) stop(); }, 1000); });
   function stop() { clearInterval(t); t = null; go.textContent = 'Start'; }
   function draw() { clock.textContent = Math.floor(left / 60) + ':' + ('0' + left % 60).slice(-2); var d = 300 - left, s = 0; rows.forEach(function (r, i) { r.classList.toggle('on', d >= s && d < s + P[i][0]); s += P[i][0]; }); }
-  add(box, [clock, h('div', { class: 'queue' }, rows), h('div', { class: 'controls' }, go, btn('Next student', function () { stop(); left = 300; draw(); }, 'ghost'))]); draw(); return stop;
+  add(box, [clock, h('div', { class: 'queue' }, rows), h('div', { class: 'controls' }, go, btn('Start again', function () { stop(); left = 300; draw(); }, 'ghost'))]); draw(); return stop;
 };
 })();

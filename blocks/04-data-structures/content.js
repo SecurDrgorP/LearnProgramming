@@ -22,7 +22,7 @@ window.BLOCK = {
    "example": "shop = [\"bread\", \"milk\"]\nshop.append(\"eggs\")\nshop.remove(\"milk\")\nprint(shop[0], len(shop))\nfor item in shop:\n    print(\"-\", item)",
    "output": "bread 2\n- bread\n- eggs",
    "practise": "Build a shopping list with a menu: add, remove, show.",
-   "homework": "Compute the average of a list of marks.",
+   "more": "Compute the average of a list of marks.",
    "ask": "How do we repeat something in Python?",
    "extra": "Show the longest word in a list.",
    "mistake": "Thinking that the first item has index 1.",
@@ -168,7 +168,7 @@ window.BLOCK = {
    "example": "phones = {\"Sara\": \"0611\"}\nphones[\"Adam\"] = \"0622\"\nprint(phones[\"Sara\"])\nprint(phones.get(\"Zoe\", \"unknown\"))\n\nprint(len({\"red\", \"blue\", \"red\"}))",
    "output": "0611\nunknown\n2",
    "practise": "Build a phone book: add, find, delete.",
-   "homework": "Count how many times each letter is in a word.",
+   "more": "Count how many times each letter is in a word.",
    "ask": "What is the index of the first item?",
    "extra": "Make a small French–English translator.",
    "mistake": "Asking for a key that is not there. Use get.",
@@ -275,8 +275,8 @@ window.BLOCK = {
    "lang": "Python",
    "example": "stack = [\"a\", \"b\", \"c\"]\nprint(stack.pop())       # c\n\nfrom collections import deque\nline = deque([\"Ali\", \"Mia\"])\nline.append(\"Tom\")\nprint(line.popleft())    # Ali",
    "output": "c\nAli",
-   "practise": "Act both out with books and people, then code undo and a ticket line.",
-   "homework": "Reverse a word with a stack.",
+   "practise": "Try both with a pile of books and a line of cups, then code undo and a ticket line.",
+   "more": "Reverse a word with a stack.",
    "ask": "When do we use a dictionary?",
    "extra": "Check that the brackets in (a + (b)) are balanced.",
    "mistake": "Taking from the wrong end.",
@@ -334,7 +334,7 @@ window.BLOCK = {
    "example": "def find(items, target):\n    low, high = 0, len(items) - 1\n    while low <= high:\n        mid = (low + high) // 2\n        if items[mid] == target: return mid\n        if items[mid] < target: low = mid + 1\n        else: high = mid - 1\n    return -1",
    "output": "find([1, 3, 5, 7, 9, 11], 7)  gives  3\nfind([1, 3, 5, 7, 9, 11], 4)  gives  -1  (not there)",
    "practise": "Find a number with 16 sorted cards, count the looks, then code it.",
-   "homework": "Play “guess 1 to 100” in at most 7 tries.",
+   "more": "Play “guess 1 to 100” in at most 7 tries.",
    "ask": "Stack or queue: a line at the bank?",
    "extra": "Count the steps of both searches and compare.",
    "mistake": "Using binary search on data that is not sorted.",
@@ -382,7 +382,7 @@ window.BLOCK = {
    "n": 23,
    "title": "Sorting and speed",
    "icon": "📊",
-   "picture": "Students line up by height, swapping two neighbours at a time.",
+   "picture": "People line up by height, swapping two neighbours at a time.",
    "teach": [
     "Bubble sort: compare two neighbours, swap",
     "Why some methods are slower",
@@ -391,8 +391,8 @@ window.BLOCK = {
    "lang": "Python",
    "example": "def bubble(a):\n    for end in range(len(a) - 1, 0, -1):\n        for i in range(end):\n            if a[i] > a[i + 1]:\n                a[i], a[i+1] = a[i+1], a[i]\n    return a\nprint(bubble([5, 2, 9, 1]))",
    "output": "[1, 2, 5, 9]",
-   "practise": "Sort yourselves by height, count the swaps, then code bubble sort.",
-   "homework": "Sort 6 cards by hand and write each step.",
+   "practise": "Line up 6 books by height, swapping only neighbours. Count the swaps, then code bubble sort.",
+   "more": "Sort 6 cards by hand and write each step.",
    "ask": "What does binary search need?",
    "extra": "Time bubble sort and sorted() with 5,000 numbers.",
    "mistake": "Going past the end of the list.",
@@ -438,20 +438,20 @@ window.BLOCK = {
   },
   {
    "n": 24,
-   "title": "Files, mini project, test 2",
+   "title": "Files, mini project, checkpoint 2",
    "icon": "💾",
    "picture": "A notebook: what you write is still there tomorrow.",
    "teach": [
     "Write to a file and read it back",
     "with closes the file for you",
-    "45-minute test; one picture each of a tree and a graph"
+    "Checkpoint 2; one picture each of a tree and a graph"
    ],
    "lang": "Python",
    "example": "with open(\"contacts.txt\", \"a\") as f:\n    f.write(\"Sara,0611\\n\")\n\nwith open(\"contacts.txt\") as f:\n    for line in f:\n        name, phone = line.strip().split(\",\")\n        print(name, \"->\", phone)",
    "output": "Sara -> 0611   (one more line each time you run it)",
-   "practise": "Test 2 (45 minutes), then start the contact manager that saves its data.",
-   "homework": "Finish the contact manager.",
-   "ask": "Which sort did we act out?",
+   "practise": "Answer the quizzes of sessions 13 to 23 again, then start the contact manager that saves its data.",
+   "more": "Finish the contact manager.",
+   "ask": "Which sort compares two neighbours?",
    "extra": "Add a search by the first letter.",
    "mistake": "Opening with \"w\" erases the old file. \"a\" adds.",
    "quiz": [
@@ -502,9 +502,7 @@ window.BLOCK = {
      "means": "Points and roads between them",
      "img": "s24-5.png"
     }
-   ],
-   "test": true,
-   "note": "Test day: use the 45 minutes of practice for the test on Python and data structures."
+   ]
   }
  ],
  "next": {

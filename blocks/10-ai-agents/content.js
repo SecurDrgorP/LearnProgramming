@@ -22,7 +22,7 @@ window.BLOCK = {
    "example": "cd Programming-Sara/practice\nopencode\n\n/models      choose a free model\n\n> Explain guess.py line by line,\n  for a beginner.\n> Do not change any file.",
    "output": "",
    "practise": "Ask the agent to explain a program that you wrote. Is it right?",
-   "homework": "Write 3 things the agent did well and 1 it did badly.",
+   "more": "Write 3 things the agent did well and 1 it did badly.",
    "ask": "Which framework is for Python?",
    "extra": "Ask the same question to two models and compare.",
    "mistake": "Giving it passwords or private files. Some free models keep your data.",
@@ -70,7 +70,7 @@ window.BLOCK = {
      "img": "s45-4.png"
     }
    ],
-   "note": "Before class: free models change often. One week before, run /models in OpenCode, choose a model and read its terms (data use, age limit). Prepare a backup demonstration. On Windows, the OpenCode documentation recommends WSL. Official site: opencode.ai"
+   "note": "Free models change often. Run /models in OpenCode, choose one and read its terms (data use, age limit). On Windows, the OpenCode documentation recommends WSL. Official site: opencode.ai"
   },
   {
    "n": 46,
@@ -86,9 +86,9 @@ window.BLOCK = {
    "example": "Goal:    add a \"clear all\" button\nContext: todo.html, plain JavaScript\nLimits:  no library, change only\n         this file\nFirst show me the plan and wait.",
    "output": "",
    "practise": "Add one feature to your to-do list with the agent.",
-   "homework": "Improve a bad request: “make my site better”.",
+   "more": "Improve a bad request: “make my site better”.",
    "ask": "What can an agent do that a chatbot cannot?",
-   "extra": "Let two groups send different requests and compare results.",
+   "extra": "Send two different requests for the same job, and compare the results.",
    "mistake": "Asking for ten things at once.",
    "quiz": [
     [
@@ -149,7 +149,7 @@ window.BLOCK = {
    "example": "git add . ; git commit -m \"Before agent\"\n   ... the agent works ...\ngit diff              what changed?\ngit restore FILE      undo a file\n\nTest: normal, empty, very long, wrong",
    "output": "",
    "practise": "Find and repair a bug that you planted or that the agent left.",
-   "homework": "Write your final project plan: 5 features, 3 screens.",
+   "more": "Write your final project plan: 5 features, 3 screens.",
    "ask": "What are the 3 parts of a good request?",
    "extra": "Ask the agent for tests, then check that they are real tests.",
    "mistake": "Accepting code that you cannot explain.",
@@ -207,7 +207,7 @@ window.BLOCK = {
    "example": "1. Plan on paper\n2. Create the folder, git init\n3. One feature -> test -> commit\n4. Next feature -> test -> commit\n5. Explain it to a friend",
    "output": "",
    "practise": "Build the first working version of your app.",
-   "homework": "Finish one more feature.",
+   "more": "Finish one more feature.",
    "ask": "How do you undo a change?",
    "extra": "Ask a friend to break your app.",
    "mistake": "A project that is too big. Cut it in half.",

@@ -69,7 +69,7 @@ window.COURSE = [
    ],
    [
     12,
-    "Problem solving and test 1"
+    "Problem solving and checkpoint 1"
    ]
   ]
  },
@@ -143,7 +143,7 @@ window.COURSE = [
    ],
    [
     24,
-    "Files, mini project, test 2"
+    "Files, mini project, checkpoint 2"
    ]
   ]
  },
@@ -259,7 +259,7 @@ window.COURSE = [
    ],
    [
     40,
-    "Memory, pointers and test 3"
+    "Memory, pointers and checkpoint 3"
    ]
   ]
  },
@@ -324,7 +324,7 @@ window.COURSE = [
  {
   "name": "Revision and final project",
   "icon": "🎓",
-  "can": "Present a project that they can explain line by line.",
+  "can": "Finish a project that you can explain line by line.",
   "color": "#925312",
   "dir": "blocks/11-revision-and-project",
   "pdf": "Block-11-revision-and-project.pdf",
@@ -342,11 +342,11 @@ window.COURSE = [
    ],
    [
     51,
-    "Finish the final projects"
+    "Finish your project"
    ],
    [
     52,
-    "Final presentations"
+    "Show your project"
    ]
   ]
  }

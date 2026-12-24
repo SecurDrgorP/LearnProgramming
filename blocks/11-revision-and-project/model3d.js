@@ -84,7 +84,7 @@ window.SCENE3D = {
         k.person(0x3f7fe8, -0.62, 0.2, 0.62); k.g.children.slice(-2).forEach(function (m) { m.position.y += 0.3; }); k.box(0.42, 0.55, 0.3, 0x5b3a1c, 0.55, 0.57, 0.25); k.box(0.52, 0.06, 0.4, 0x5b3a1c, 0.55, 0.87, 0.25, { rx: 0.25 }); k.cyl(0.02, 0.3, 0x1d2b45, 0.55, 1.02, 0.2); k.ball(0.06, 0x1d2b45, 0.55, 1.18, 0.2);
       }, null, null, { s: [52] }),
     PART(['Audience', 'Le public', 'الجمهور'],
-      ['The audience is the people who listen to you: your classmates, your teacher, perhaps your family.', 'Le public, ce sont les personnes qui t’écoutent : tes camarades, ton professeur, peut-être ta famille.', 'الجمهور هم الأشخاص الذين يستمعون إليك: زملاؤك وأستاذك وربما عائلتك.'],
+      ['The audience is the people who listen to you: your friends, your family, perhaps a future boss.', 'Le public, ce sont les personnes qui t’écoutent : tes amis, ta famille, peut-être un futur patron.', 'الجمهور هم الأشخاص الذين يستمعون إليك: أصدقاؤك وعائلتك وربما مديرك المستقبلي.'],
       ['You choose your words for them. For your grandmother, say "the app remembers your list", not "the database saves the rows". Speak to people, not to the screen.', 'Tu choisis tes mots pour lui. À ta grand-mère, dis « l’appli se souvient de ta liste », pas « la base de données enregistre les lignes ». Parle aux gens, pas à l’écran.', 'تختار كلماتك من أجله. قل لجدتك «التطبيق يتذكر قائمتك»، ولا تقل «قاعدة البيانات تحفظ الأسطر». تكلّم مع الناس لا مع الشاشة.'],
       function (k) {
         var c = [0x3f7fe8, 0xf2a93b, 0x1b9f5a, 0xa13d8e, 0xe0584f, 0x2b9fb0, 0x8a4fd0], s = [0xf0c29a, 0xc98f62, 0x8d5a3a], n = 0; k.box(2.1, 0.4, 0.75, 0x6b4a2a, 0, 0.2, -0.45);
@@ -99,7 +99,7 @@ window.SCENE3D = {
         k.cyl(0.05, 1.0, 0x5b6472, -0.62, 0.5, -0.3); k.box(0.5, 0.08, 0.4, 0x5b6472, -0.62, 0.05, -0.3); k.box(0.5, 0.08, 0.4, 0x5b6472, 0.42, 0.05, 0.25); k.cyl(0.05, 0.42, 0x5b6472, 0.42, 0.25, 0.25);
       }, null, null, { s: [52] }),
     PART(['Launch', 'Le lancement', 'الإطلاق'],
-      ['The launch is the moment when your project leaves the classroom and real people can use it. The rocket takes off!', 'Le lancement est le moment où ton projet quitte la classe et où de vraies personnes peuvent l’utiliser. La fusée décolle !', 'الإطلاق هو اللحظة التي يغادر فيها مشروعك القسم ويستطيع أناس حقيقيون استعماله. الصاروخ ينطلق!'],
+      ['The launch is the moment when your project leaves your computer and real people can use it. The rocket takes off!', 'Le lancement est le moment où ton projet quitte ton ordinateur et où de vraies personnes peuvent l’utiliser. La fusée décolle !', 'الإطلاق هو اللحظة التي يغادر فيها مشروعك حاسوبك ويستطيع أناس حقيقيون استعماله. الصاروخ ينطلق!'],
       ['It is not the end, it is your first step. Put the link in your CV, share it with friends, and choose one small thing to build next month.', 'Ce n’est pas la fin, c’est ton premier pas. Mets le lien dans ton CV, partage-le avec tes amis et choisis une petite chose à créer le mois prochain.', 'ليست النهاية بل خطوتك الأولى. ضع الرابط في سيرتك الذاتية، وشاركه مع أصدقائك، واختر شيئًا صغيرًا تنجزه الشهر القادم.'],
       function (k) {
         [[-0.55, 0.2, 0.3], [0.55, 0.2, 0.32], [0, 0.22, 0.36], [-0.3, -0.35, 0.3], [0.32, -0.35, 0.3], [-0.2, 0.55, 0.26], [0.28, 0.58, 0.24]].forEach(function (p) { k.ball(p[2], 0xe9edf4, p[0], p[2] * 0.75, p[1]); });

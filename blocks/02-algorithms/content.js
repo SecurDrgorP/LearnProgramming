@@ -21,10 +21,10 @@ window.BLOCK = {
    "lang": "Make tea",
    "example": "1. Fill the kettle with water\n2. Switch it on\n3. Wait until it boils\n4. Put the tea in the cup\n5. Pour the water\n6. Wait 3 minutes",
    "output": "",
-   "practise": "“Robot teacher”: students give exact orders and you obey them literally.",
-   "homework": "Write the steps to brush your teeth for a robot.",
-   "ask": "Who shows their homework program?",
-   "extra": "Fold a paper plane from another pair’s written steps.",
+   "practise": "Write exact orders for a robot that makes a sandwich. Then obey your own words literally: where does it go wrong?",
+   "more": "Write the steps to brush your teeth for a robot.",
+   "ask": "Which program did you write last? What did each line do?",
+   "extra": "Write the steps to fold a paper plane, then follow only your own words.",
    "mistake": "Steps that are too vague, such as “prepare the tea”.",
    "quiz": [
     [
@@ -98,7 +98,7 @@ window.BLOCK = {
    "example": "START\n  look at the sky\n  IF it rains\n    take an umbrella\n  ELSE\n    take sunglasses\n  go out\nEND",
    "output": "",
    "practise": "Draw your morning routine with at least two questions.",
-   "homework": "Draw how you decide what to eat.",
+   "more": "Draw how you decide what to eat.",
    "ask": "What must every algorithm have?",
    "extra": "Draw the flowchart of a cash machine.",
    "mistake": "A diamond with only one exit.",
@@ -166,7 +166,7 @@ window.BLOCK = {
    "example": "READ length\nREAD width\narea = length * width\nSHOW area\n\nlength 5, width 3 -> 15",
    "output": "15",
    "practise": "Do it with real boxes and paper, then write the area and the perimeter.",
-   "homework": "Write pseudocode: how many days have you lived?",
+   "more": "Write pseudocode: how many days have you lived?",
    "ask": "Which shape means “question”?",
    "extra": "Swap the content of two boxes. You need a third box.",
    "mistake": "Reading = as “is equal to”. Here it means “put into”.",
@@ -244,7 +244,7 @@ window.BLOCK = {
    "example": "READ a, b, c\nlargest = a\nIF b > largest\n  largest = b\nIF c > largest\n  largest = c\nSHOW largest",
    "output": "With 7, 12, 9 the screen shows 12.",
    "practise": "Pass or fail from a mark, then the largest of three numbers.",
-   "homework": "Write the rules for the price of a bus ticket.",
+   "more": "Write the rules for the price of a bus ticket.",
    "ask": "What is a variable?",
    "extra": "Is this year a leap year?",
    "mistake": "Forgetting the case “equal”: is 10 a pass?",
@@ -333,7 +333,7 @@ window.BLOCK = {
    "example": "total = 0\nFOR n FROM 1 TO 100\n  total = total + n\nSHOW total\n\nresult: 5050",
    "output": "5050",
    "practise": "Trace the loop on paper for 1 to 5, then play guess-the-number.",
-   "homework": "Write pseudocode for the 7 times table.",
+   "more": "Write pseudocode for the 7 times table.",
    "ask": "When do we use ELSE?",
    "extra": "Find 5050 without a loop: 100 x 101 / 2.",
    "mistake": "An endless loop: nothing changes inside it.",
@@ -398,19 +398,19 @@ window.BLOCK = {
   },
   {
    "n": 12,
-   "title": "Problem solving and test 1",
+   "title": "Problem solving and checkpoint 1",
    "icon": "🧩",
    "picture": "You eat a big pizza one slice at a time.",
    "teach": [
     "Read, find input and output, cut into small steps",
     "Test your steps with an easy example",
-    "45-minute written test on sessions 7 to 11"
+    "Checkpoint 1: look back at sessions 7 to 11"
    ],
    "lang": "The method",
    "example": "1. What do I have?\n2. What do I want?\n3. What are the small steps?\n4. Try it with real numbers\n5. Repair and try again",
    "output": "",
-   "practise": "Solve one problem together, then take test 1 (45 minutes).",
-   "homework": "Rest. Check that Python still runs at home.",
+   "practise": "Solve one problem with the method. Then answer the quizzes of sessions 7 to 11 again, from memory.",
+   "more": "Rest. Check that Python still runs on your computer.",
    "ask": "Name one loop from your daily life.",
    "extra": "Bonus question: find the second largest of three numbers.",
    "mistake": "Starting to write before understanding the question.",
@@ -470,9 +470,7 @@ window.BLOCK = {
      "means": "An easy example to check the steps",
      "img": "s12-3.png"
     }
-   ],
-   "test": true,
-   "note": "Test day: use the 45 minutes of practice for the test on sessions 7 to 11."
+   ]
   }
  ],
  "next": {

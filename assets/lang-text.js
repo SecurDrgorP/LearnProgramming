@@ -189,10 +189,6 @@ window.LANGTEXT = {
 "Tu lances une chanson",
 "تضغط على زر تشغيل أغنية"
 ],
-"Play “be the computer” in teams of four, then label a photo of a PC.": [
-"Joue à « être l'ordinateur » en équipe de quatre, puis légende la photo d'un PC.",
-"العب لعبة «كن أنت الحاسوب» في فريق من أربعة، ثم اكتب أسماء الأجزاء على صورة حاسوب."
-],
 "Find the RAM and storage of your phone.": [
 "Trouve la RAM et le stockage de ton téléphone.",
 "ابحث عن سعة الذاكرة (RAM) وسعة التخزين في هاتفك."
@@ -401,10 +397,6 @@ window.LANGTEXT = {
 "Un chemin est une adresse",
 "المسار هو عنوان"
 ],
-"Build the course folder that you will use for 6 months.": [
-"Crée le dossier du cours que tu utiliseras pendant 6 mois.",
-"أنشئ مجلد الدورة الذي ستستعمله لمدة 6 أشهر."
-],
 "Find the extension of 5 files.": [
 "Trouve l'extension de 5 fichiers.",
 "ابحث عن امتداد 5 ملفات."
@@ -512,10 +504,6 @@ window.LANGTEXT = {
 "The trip of a page": [
 "Le voyage d'une page",
 "رحلة صفحة"
-],
-"Draw the trip of a web page in pairs, then play “real or fake?”.": [
-"Dessine à deux le voyage d'une page web, puis joue à « vrai ou faux ? ».",
-"ارسم مع زميلك رحلة صفحة ويب، ثم العب «حقيقي أم مزيف؟»."
 ],
 "Turn on two-step verification on one account.": [
 "Active la vérification en deux étapes sur un compte.",
@@ -777,21 +765,9 @@ window.LANGTEXT = {
 "Faire du thé",
 "تحضير الشاي"
 ],
-"“Robot teacher”: students give exact orders and you obey them literally.": [
-"« Professeur robot » : les élèves donnent des ordres exacts et tu les suis à la lettre.",
-"«الأستاذ الروبوت»: يعطي التلاميذ أوامر دقيقة وأنت تنفّذها حرفيًا."
-],
 "Write the steps to brush your teeth for a robot.": [
 "Écris, pour un robot, les étapes pour se brosser les dents.",
 "اكتب لروبوت خطوات تنظيف الأسنان."
-],
-"Who shows their homework program?": [
-"Qui montre son programme du devoir ?",
-"من يعرض برنامج واجبه المنزلي؟"
-],
-"Fold a paper plane from another pair’s written steps.": [
-"Plie un avion en papier en suivant les étapes écrites par un autre binôme.",
-"اطوِ طائرة ورقية باتباع الخطوات التي كتبها ثنائي آخر."
 ],
 "Steps that are too vague, such as “prepare the tea”.": [
 "Des étapes trop vagues, comme « prépare le thé ».",
@@ -1325,10 +1301,6 @@ window.LANGTEXT = {
 "Une boucle qui ne s'arrête jamais",
 "حلقة لا تتوقف أبدًا"
 ],
-"Problem solving and test 1": [
-"Résolution de problèmes et test 1",
-"حل المسائل والاختبار 1"
-],
 "You eat a big pizza one slice at a time.": [
 "On mange une grande pizza une part à la fois.",
 "تأكل البيتزا الكبيرة قطعة بعد قطعة."
@@ -1341,21 +1313,9 @@ window.LANGTEXT = {
 "Teste tes étapes avec un exemple facile",
 "اختبر خطواتك بمثال سهل"
 ],
-"45-minute written test on sessions 7 to 11": [
-"Test écrit de 45 minutes sur les séances 7 à 11",
-"اختبار كتابي مدته 45 دقيقة حول الحصص من 7 إلى 11"
-],
 "The method": [
 "La méthode",
 "الطريقة"
-],
-"Solve one problem together, then take test 1 (45 minutes).": [
-"Résous un problème avec le groupe, puis passe le test 1 (45 minutes).",
-"حلّ مسألة واحدة مع المجموعة، ثم اجتز الاختبار 1 (45 دقيقة)."
-],
-"Rest. Check that Python still runs at home.": [
-"Repose-toi. Vérifie que Python fonctionne toujours chez toi.",
-"استرح. تأكد أن Python ما زال يعمل في منزلك."
 ],
 "Name one loop from your daily life.": [
 "Cite une boucle de ta vie quotidienne.",
@@ -1485,10 +1445,6 @@ window.LANGTEXT = {
 "Un exemple facile pour vérifier les étapes",
 "مثال سهل للتحقق من الخطوات"
 ],
-"Test day: use the 45 minutes of practice for the test on sessions 7 to 11.": [
-"Jour de test : utilise les 45 minutes de pratique pour le test sur les séances 7 à 11.",
-"يوم الاختبار: استعمل 45 دقيقة المخصصة للتدرّب لإجراء الاختبار حول الحصص من 7 إلى 11."
-],
 "First programs": [
 "Premiers programmes",
 "البرامج الأولى"
@@ -1548,10 +1504,6 @@ window.LANGTEXT = {
 "Make a program that tells a mini story with the answers.": [
 "Fais un programme qui raconte une mini-histoire avec les réponses.",
 "أنشئ برنامجا يحكي قصة قصيرة باستعمال الأجوبة."
-],
-"Correct test 1: which question was hardest?": [
-"Correction du test 1 : quelle question était la plus difficile ?",
-"تصحيح الاختبار 1: ما أصعب سؤال؟"
 ],
 "Print the same card 3 times with new answers.": [
 "Affiche la même carte 3 fois avec de nouvelles réponses.",
@@ -2301,10 +2253,6 @@ window.LANGTEXT = {
 "Où on les rencontre : le bouton Annuler, la file de l'imprimante",
 "أين نجدهما: زر التراجع، طابور الطابعة"
 ],
-"Act both out with books and people, then code undo and a ticket line.": [
-"Joue les deux avec des livres et des personnes, puis code l'annulation et une file de tickets.",
-"مثل الاثنين بالكتب والأشخاص، ثم برمج التراجع وطابور التذاكر."
-],
 "Reverse a word with a stack.": [
 "Inverse un mot avec une pile.",
 "اعكس كلمة باستعمال مكدس."
@@ -2473,10 +2421,6 @@ window.LANGTEXT = {
 "Tri et vitesse",
 "الترتيب والسرعة"
 ],
-"Students line up by height, swapping two neighbours at a time.": [
-"Les élèves se rangent par taille, en échangeant deux voisins à la fois.",
-"يصطف التلاميذ حسب الطول، بتبديل جارين في كل مرة."
-],
 "Bubble sort: compare two neighbours, swap": [
 "Tri à bulles : comparer deux voisins, échanger",
 "الترتيب الفقاعي: مقارنة جارين، ثم التبديل"
@@ -2488,10 +2432,6 @@ window.LANGTEXT = {
 "In real life: sorted()": [
 "Dans la vraie vie : sorted()",
 "في الواقع: sorted()"
-],
-"Sort yourselves by height, count the swaps, then code bubble sort.": [
-"Rangez-vous par taille, comptez les échanges, puis codez le tri à bulles.",
-"رتبوا أنفسكم حسب الطول، واحسبوا عدد التبديلات، ثم برمجوا الترتيب الفقاعي."
 ],
 "Sort 6 cards by hand and write each step.": [
 "Trie 6 cartes à la main et écris chaque étape.",
@@ -2569,10 +2509,6 @@ window.LANGTEXT = {
 "Certaines méthodes demandent moins d'étapes",
 "بعض الطرق تحتاج إلى خطوات أقل"
 ],
-"Files, mini project, test 2": [
-"Fichiers, mini-projet, test 2",
-"الملفات، مشروع صغير، الاختبار 2"
-],
 "A notebook: what you write is still there tomorrow.": [
 "Un cahier : ce que tu écris est encore là demain.",
 "دفتر: ما تكتبه يبقى موجودا غدا."
@@ -2585,21 +2521,9 @@ window.LANGTEXT = {
 "with ferme le fichier pour toi",
 "with يغلق الملف بدلا عنك"
 ],
-"45-minute test; one picture each of a tree and a graph": [
-"Test de 45 minutes ; une image d'un arbre et une image d'un graphe",
-"اختبار مدته 45 دقيقة؛ صورة لشجرة وصورة لمبيان (graph)"
-],
-"Test 2 (45 minutes), then start the contact manager that saves its data.": [
-"Test 2 (45 minutes), puis commence le gestionnaire de contacts qui enregistre ses données.",
-"الاختبار 2 (45 دقيقة)، ثم ابدأ مدير جهات الاتصال الذي يحفظ بياناته."
-],
 "Finish the contact manager.": [
 "Termine le gestionnaire de contacts.",
 "أكمل مدير جهات الاتصال."
-],
-"Which sort did we act out?": [
-"Quel tri avons-nous joué ?",
-"أي ترتيب مثلناه؟"
 ],
 "Add a search by the first letter.": [
 "Ajoute une recherche par la première lettre.",
@@ -2673,10 +2597,6 @@ window.LANGTEXT = {
 "Des points et des routes entre eux",
 "نقاط وطرق بينها"
 ],
-"Test day: use the 45 minutes of practice for the test on Python and data structures.": [
-"Jour de test : les 45 minutes de pratique servent au test sur Python et les structures de données.",
-"يوم الاختبار: تخصص 45 دقيقة من التدريب للاختبار حول Python وهياكل البيانات."
-],
 "HTML structure": [
 "La structure HTML",
 "بنية HTML"
@@ -2716,10 +2636,6 @@ window.LANGTEXT = {
 "Add a section “My favourite things”.": [
 "Ajoute une section « Mes choses préférées ».",
 "أضف قسما بعنوان «أشيائي المفضلة»."
-],
-"Show your contact manager.": [
-"Montre ton gestionnaire de contacts.",
-"اعرض برنامجك لإدارة جهات الاتصال."
 ],
 "Link two pages together.": [
 "Relie deux pages entre elles.",
@@ -2804,10 +2720,6 @@ window.LANGTEXT = {
 "A paper form at an office: labels, boxes and a button.": [
 "Un formulaire papier dans un bureau : des étiquettes, des cases et un bouton.",
 "نموذج ورقي في مكتب: تسميات وخانات وزر."
-],
-"Build a registration form for this course, and a table of our sessions.": [
-"Crée un formulaire d'inscription pour ce cours, et un tableau de nos séances.",
-"أنشئ نموذج تسجيل لهذه الدورة، وجدولا لحصصنا."
 ],
 "Add a list of your 5 favourite films.": [
 "Ajoute une liste de tes 5 films préférés.",
@@ -3509,10 +3421,6 @@ window.LANGTEXT = {
 "Comprendre les types, les classes et les objets.",
 "فهم الأنواع والأصناف والكائنات."
 ],
-"Stricter than Python. Students are ready for rules now.": [
-"Plus strict que Python. Les élèves sont maintenant prêts pour les règles.",
-"أكثر صرامة من Python. الطلاب مستعدون الآن للقواعد."
-],
 "Python is a friendly chat. Java is an official form: every field has a type.": [
 "Python est une discussion entre amis. Java est un formulaire officiel : chaque champ a un type.",
 "Python محادثة ودية. Java نموذج رسمي: كل حقل له نوع."
@@ -3536,10 +3444,6 @@ window.LANGTEXT = {
 "Print your name, age and city with the right types.": [
 "Affiche ton nom, ton âge et ta ville avec les bons types.",
 "اعرض اسمك وعمرك ومدينتك بالأنواع الصحيحة."
-],
-"Show one thing your to-do list can do.": [
-"Montre une chose que ta liste de tâches sait faire.",
-"اعرض شيئا واحدا تستطيع قائمة مهامك فعله."
 ],
 "Read the mark with Scanner.": [
 "Lis la note avec Scanner.",
@@ -4093,10 +3997,6 @@ window.LANGTEXT = {
 "Lire après la fin est dangereux",
 "القراءة بعد النهاية خطيرة"
 ],
-"Memory, pointers and test 3": [
-"Mémoire, pointeurs et test 3",
-"الذاكرة والمؤشرات والاختبار 3"
-],
 "A house has a value inside and an address on the door.": [
 "Une maison a une valeur à l'intérieur et une adresse sur la porte.",
 "للبيت قيمة في الداخل وعنوان على الباب."
@@ -4108,14 +4008,6 @@ window.LANGTEXT = {
 "&x gives the address, *p goes to it": [
 "&x donne l'adresse, *p y va",
 "&x يعطي العنوان، و *p يذهب إليه"
-],
-"45-minute test on web, Java and C++": [
-"Test de 45 minutes sur le web, Java et C++",
-"اختبار مدته 45 دقيقة حول الويب و Java و C++"
-],
-"A first look at pointers (one drawing, one program), then test 3 (45 minutes).": [
-"Un premier regard sur les pointeurs (un dessin, un programme), puis le test 3 (45 minutes).",
-"نظرة أولى على المؤشرات (رسم واحد، برنامج واحد)، ثم الاختبار 3 (45 دقيقة)."
 ],
 "List the topics you want to revise.": [
 "Fais la liste des sujets que tu veux réviser.",
@@ -4188,10 +4080,6 @@ window.LANGTEXT = {
 "Follow the arrow to the box": [
 "Suis la flèche jusqu'à la boîte",
 "اتبع السهم إلى الصندوق"
-],
-"Test day: use the 45 minutes of practice for the test on web, Java and C++. The example goes inside main.": [
-"Jour de test : utilise les 45 minutes d'exercices pour le test sur le web, Java et C++. L'exemple se place à l'intérieur de main.",
-"يوم الاختبار: استعمل 45 دقيقة المخصصة للتدرّب لإجراء الاختبار حول الويب و Java و C++. يوضع المثال داخل main."
 ],
 "Git and GitHub": [
 "Git et GitHub",
@@ -4409,10 +4297,6 @@ window.LANGTEXT = {
 "Page introuvable",
 "الصفحة غير موجودة"
 ],
-"Before class: python -m pip install flask": [
-"Avant le cours : python -m pip install flask",
-"قبل الحصة: python -m pip install flask"
-],
 "Flask and data": [
 "Flask et les données",
 "Flask والبيانات"
@@ -4533,10 +4417,6 @@ window.LANGTEXT = {
 "Lequel pour quoi ?",
 "أيها لأي غرض؟"
 ],
-"Teacher demonstration, then each group presents one framework.": [
-"Démonstration du professeur, puis chaque groupe présente un framework.",
-"عرض من الأستاذ، ثم تقدّم كل مجموعة إطار عمل واحدًا."
-],
 "Choose your final project idea. Write 5 lines.": [
 "Choisis l'idée de ton projet final. Écris 5 lignes.",
 "اختر فكرة مشروعك النهائي. اكتب 5 أسطر."
@@ -4604,10 +4484,6 @@ window.LANGTEXT = {
 "A live chat screen in the browser": [
 "Un écran de discussion en direct dans le navigateur",
 "شاشة دردشة مباشرة في المتصفح"
-],
-"A small guest book for a class": [
-"Un petit livre d'or pour une classe",
-"سجل زوار صغير لقسم دراسي"
 ],
 "Web interfaces, in JavaScript": [
 "Interfaces web, en JavaScript",
@@ -4741,10 +4617,6 @@ window.LANGTEXT = {
 "Il demande avant d'agir",
 "يستأذن قبل أن يتصرف"
 ],
-"Before class: free models change often. One week before, run /models in OpenCode, choose a model and read its terms (data use, age limit). Prepare a backup demonstration. On Windows, the OpenCode documentation recommends WSL. Official site: opencode.ai": [
-"Avant le cours : les modèles gratuits changent souvent. Une semaine avant, lance /models dans OpenCode, choisis un modèle et lis ses conditions (utilisation des données, âge minimum). Prépare une démonstration de secours. Sur Windows, la documentation d'OpenCode recommande WSL. Site officiel : opencode.ai",
-"قبل الحصة: النماذج المجانية تتغير كثيرًا. قبل أسبوع، شغّل /models في OpenCode، واختر نموذجًا واقرأ شروطه (استعمال البيانات، الحد الأدنى للسن). حضّر عرضًا احتياطيًا. على Windows، توصي وثائق OpenCode باستعمال WSL. الموقع الرسمي: opencode.ai"
-],
 "Good requests": [
 "Les bonnes demandes",
 "الطلبات الجيدة"
@@ -4780,10 +4652,6 @@ window.LANGTEXT = {
 "What can an agent do that a chatbot cannot?": [
 "Que peut faire un agent qu'un chatbot ne peut pas faire ?",
 "ماذا يستطيع الوكيل أن يفعل ولا يستطيعه روبوت الدردشة؟"
-],
-"Let two groups send different requests and compare results.": [
-"Laisse deux groupes envoyer des demandes différentes et compare les résultats.",
-"دع مجموعتين ترسلان طلبين مختلفين وقارن النتائج."
 ],
 "Asking for ten things at once.": [
 "Demander dix choses à la fois.",
@@ -5081,10 +4949,6 @@ window.LANGTEXT = {
 "Révision et projet final",
 "المراجعة والمشروع النهائي"
 ],
-"Present a project that they can explain line by line.": [
-"Présenter un projet que les élèves savent expliquer ligne par ligne.",
-"تقديم مشروع يستطيع التلاميذ شرحه سطرًا بسطر."
-],
 "Time to repair, finish and be proud.": [
 "C'est le moment de réparer, de finir et d'être fier.",
 "حان وقت الإصلاح والإنهاء والافتخار."
@@ -5101,14 +4965,6 @@ window.LANGTEXT = {
 "Fonctions et listes",
 "الدوال والقوائم"
 ],
-"Students choose the hard topics": [
-"Les élèves choisissent les sujets difficiles",
-"التلاميذ يختارون المواضيع الصعبة"
-],
-"Stations: each table repairs one topic. Change table every 15 minutes.": [
-"Ateliers : chaque table répare un sujet. Change de table toutes les 15 minutes.",
-"ورشات: كل طاولة تعالج موضوعًا واحدًا. غيّر الطاولة كل 15 دقيقة."
-],
 "Redo one exercise that was hard.": [
 "Refais un exercice qui était difficile.",
 "أعد حل تمرين كان صعبًا."
@@ -5116,14 +4972,6 @@ window.LANGTEXT = {
 "Which session was the hardest for you?": [
 "Quelle séance a été la plus difficile pour toi ?",
 "ما هي أصعب حصة بالنسبة لك؟"
-],
-"Strong students lead a table.": [
-"Les élèves avancés animent une table.",
-"التلاميذ المتقدمون يقودون طاولة."
-],
-"Repeating the lecture. Let students practise.": [
-"Répéter le cours. Laisse les élèves s'exercer.",
-"إعادة إلقاء الدرس. دع التلاميذ يتدربون."
 ],
 "What does \"sun\".upper() give?": [
 "Que donne \"sun\".upper() ?",
@@ -5177,10 +5025,6 @@ window.LANGTEXT = {
 "La même boucle",
 "الحلقة نفسها"
 ],
-"Bug hunt in teams: one broken program in each language.": [
-"Chasse aux bugs en équipes : un programme cassé dans chaque langage.",
-"صيد الأخطاء في فرق: برنامج معطّل بكل لغة."
-],
 "Prepare a list of what is missing in your project.": [
 "Prépare une liste de ce qui manque dans ton projet.",
 "حضّر قائمة بما ينقص مشروعك."
@@ -5229,10 +5073,6 @@ window.LANGTEXT = {
 "Les règles d'écriture d'un langage",
 "قواعد الكتابة في لغة البرمجة"
 ],
-"Finish the final projects": [
-"Terminer les projets finaux",
-"إنهاء المشاريع النهائية"
-],
 "Check the car before the long trip.": [
 "Vérifie la voiture avant le long voyage.",
 "افحص السيارة قبل السفر الطويل."
@@ -5245,21 +5085,9 @@ window.LANGTEXT = {
 "Tester avec un ami",
 "الاختبار مع صديق"
 ],
-"Prepare 5 minutes of talk": [
-"Préparer 5 minutes de présentation",
-"تحضير عرض شفهي مدته 5 دقائق"
-],
 "Final check": [
 "Vérification finale",
 "التحقق النهائي"
-],
-"Work on your project, then rehearse with a partner.": [
-"Travaille sur ton projet, puis répète ta présentation avec un camarade.",
-"اعمل على مشروعك، ثم تدرّب على العرض مع زميل."
-],
-"Rehearse at home with a watch: 5 minutes.": [
-"Répète à la maison avec une montre : 5 minutes.",
-"تدرّب على العرض في البيت مع ساعة: 5 دقائق."
 ],
 "What is still missing in your project?": [
 "Que manque-t-il encore dans ton projet ?",
@@ -5345,49 +5173,21 @@ window.LANGTEXT = {
 "Une deuxième copie à un autre endroit",
 "نسخة ثانية في مكان آخر"
 ],
-"Final presentations": [
-"Présentations finales",
-"العروض النهائية"
-],
 "Opening night: show what you built.": [
 "Soir de première : montre ce que tu as construit.",
 "ليلة الافتتاح: اعرض ما أنجزته."
-],
-"5 minutes for each student": [
-"5 minutes pour chaque élève",
-"5 دقائق لكل تلميذ"
 ],
 "Show, explain one piece of code, say what was hard": [
 "Montrer, expliquer un morceau de code, dire ce qui était difficile",
 "اعرض، واشرح جزءًا من الشفرة، وقل ما كان صعبًا"
 ],
-"Certificates and next steps": [
-"Certificats et prochaines étapes",
-"الشهادات والخطوات القادمة"
-],
 "Your 5 minutes": [
 "Tes 5 minutes",
 "عرضك في 5 دقائق"
 ],
-"Present, answer one question, and applaud everyone.": [
-"Présente, réponds à une question et applaudis tout le monde.",
-"قدّم عرضك، وأجب عن سؤال واحد، وصفّق للجميع."
-],
 "Choose one thing to build next month.": [
 "Choisis une chose à créer le mois prochain.",
 "اختر شيئًا واحدًا تنجزه الشهر القادم."
-],
-"Who wants to start?": [
-"Qui veut commencer ?",
-"من يريد أن يبدأ؟"
-],
-"Ask a good question to another student.": [
-"Pose une bonne question à un autre élève.",
-"اطرح سؤالًا جيدًا على تلميذ آخر."
-],
-"Letting the first speakers use too much time.": [
-"Laisser les premiers prendre trop de temps.",
-"ترك المتحدثين الأوائل يأخذون وقتًا أطول من اللازم."
 ],
 "How long is your talk?": [
 "Combien de temps dure ta présentation ?",
@@ -5449,10 +5249,6 @@ window.LANGTEXT = {
 "Ce qui était bien, ce qui peut être mieux",
 "ما كان جيدًا، وما يمكن تحسينه"
 ],
-"With 5 minutes each, 2 hours is enough for about 18 students. With more, use session 51 too.": [
-"Avec 5 minutes chacun, 2 heures suffisent pour environ 18 élèves. S'ils sont plus nombreux, utilise aussi la séance 51.",
-"مع 5 دقائق لكل تلميذ، تكفي ساعتان لحوالي 18 تلميذًا. إذا كان العدد أكبر، فاستعمل الحصة 51 أيضًا."
-],
 "words = [\"sun\", \"sea\", \"sand\"]\n\nfor w in words:\n    if len(w) == 3:\n        print(w.upper())\n\n# What does it print? Why?": [
 "words = [\"sun\", \"sea\", \"sand\"]\n\nfor w in words:\n    if len(w) == 3:\n        print(w.upper())\n\n# Qu'est-ce que ça affiche ? Pourquoi ?",
 "words = [\"sun\", \"sea\", \"sand\"]\n\nfor w in words:\n    if len(w) == 3:\n        print(w.upper())\n\n# ماذا يطبع؟ ولماذا؟"
@@ -5469,41 +5265,17 @@ window.LANGTEXT = {
 "La programmation, à partir de zéro",
 "البرمجة من الصفر"
 ],
-"My calendar | Programming, from zero": [
-"Mon calendrier | La programmation, à partir de zéro",
-"تقويمي | البرمجة من الصفر"
-],
-"Please switch on JavaScript to see the calendar.": [
-"Active JavaScript pour voir le calendrier.",
-"فعّل JavaScript لترى التقويم."
-],
 "Please switch on JavaScript to see this course.": [
 "Active JavaScript pour voir ce cours.",
 "فعّل JavaScript لترى هذا الدرس."
-],
-"11 blocks, 52 sessions of 2 hours. Every block has its own space with slides, live simulations and a PDF.": [
-"11 blocs, 52 séances de 2 heures. Chaque bloc a son propre espace avec des diapositives, des simulations en direct et un PDF.",
-"11 وحدة، 52 حصة من ساعتين. لكل وحدة فضاؤها الخاص مع شرائح ومحاكاة حية وملف PDF."
 ],
 "Start session 1": [
 "Commencer la séance 1",
 "ابدأ الحصة 1"
 ],
-"My calendar": [
-"Mon calendrier",
-"تقويمي"
-],
 "Open": [
 "Ouvrir",
 "افتح"
-],
-"In the classroom": [
-"En classe",
-"في القسم"
-],
-"Use the arrow keys to move. Press N for the teacher notes and F for full screen.": [
-"Utilise les flèches du clavier pour te déplacer. Appuie sur N pour les notes du professeur et sur F pour le plein écran.",
-"استعمل مفاتيح الأسهم للتنقل. اضغط N لملاحظات الأستاذ و F لملء الشاشة."
 ],
 "Reset progress on this computer": [
 "Effacer la progression sur cet ordinateur",
@@ -5549,10 +5321,6 @@ window.LANGTEXT = {
 "Séances",
 "الحصص"
 ],
-"Teacher notes": [
-"Notes du professeur",
-"ملاحظات الأستاذ"
-],
 "←": [
 "←",
 "→"
@@ -5569,10 +5337,6 @@ window.LANGTEXT = {
 "Suivant →",
 "التالي ←"
 ],
-"Notes": [
-"Notes",
-"ملاحظات"
-],
 "Full screen": [
 "Plein écran",
 "ملء الشاشة"
@@ -5580,26 +5344,6 @@ window.LANGTEXT = {
 "← All blocks": [
 "← Tous les blocs",
 "→ كل الوحدات"
-],
-"Calendar": [
-"Calendrier",
-"التقويم"
-],
-"Plan of the two hours": [
-"Plan des deux heures",
-"خطة الساعتين"
-],
-"Review": [
-"Révision",
-"مراجعة"
-],
-"Watch": [
-"Regarder",
-"شاهد"
-],
-"Break": [
-"Pause",
-"استراحة"
 ],
 "Test": [
 "Test",
@@ -5661,10 +5405,6 @@ window.LANGTEXT = {
 "Pas celle-ci. Essaie encore.",
 "ليست هذه. حاول مرة أخرى."
 ],
-"Start the timer": [
-"Lancer le minuteur",
-"شغّل المؤقت"
-],
 "Continue": [
 "Continuer",
 "تابع"
@@ -5673,21 +5413,9 @@ window.LANGTEXT = {
 "Pause",
 "إيقاف مؤقت"
 ],
-"Time is up": [
-"Le temps est écoulé",
-"انتهى الوقت"
-],
-"Test day": [
-"Jour de test",
-"يوم الاختبار"
-],
 "Your turn": [
 "À toi",
 "دورك"
-],
-"Everyone": [
-"Tout le monde",
-"الجميع"
 ],
 "Challenge": [
 "Défi",
@@ -5705,97 +5433,13 @@ window.LANGTEXT = {
 "Redis-le avec tes mots",
 "أعدها بكلماتك"
 ],
-"Homework": [
-"Devoir",
-"واجب منزلي"
-],
 "Next": [
 "Suivant",
 "التالي"
 ],
-"Learn (25 min): start with the image, then show one idea at a time. Watch (20 min): example and live show. Before each step, ask “what will happen?”": [
-"Apprendre (25 min) : commencer par l'image, puis montrer une idée à la fois. Regarder (20 min) : exemple et démonstration. Avant chaque étape, demander « que va-t-il se passer ? »",
-"تعلّم (25 دقيقة): ابدأ بالصورة، ثم أظهر فكرة واحدة في كل مرة. شاهد (20 دقيقة): المثال والعرض الحي. قبل كل خطوة، اسأل «ماذا سيحدث؟»"
-],
 "Done": [
 "Terminé",
 "تم"
-],
-"January": [
-"janvier",
-"يناير"
-],
-"February": [
-"février",
-"فبراير"
-],
-"March": [
-"mars",
-"مارس"
-],
-"April": [
-"avril",
-"أبريل"
-],
-"May": [
-"mai",
-"ماي"
-],
-"June": [
-"juin",
-"يونيو"
-],
-"July": [
-"juillet",
-"يوليوز"
-],
-"August": [
-"août",
-"غشت"
-],
-"September": [
-"septembre",
-"شتنبر"
-],
-"October": [
-"octobre",
-"أكتوبر"
-],
-"November": [
-"novembre",
-"نونبر"
-],
-"December": [
-"décembre",
-"دجنبر"
-],
-"Monday": [
-"lundi",
-"الاثنين"
-],
-"Tuesday": [
-"mardi",
-"الثلاثاء"
-],
-"Wednesday": [
-"mercredi",
-"الأربعاء"
-],
-"Thursday": [
-"jeudi",
-"الخميس"
-],
-"Friday": [
-"vendredi",
-"الجمعة"
-],
-"Saturday": [
-"samedi",
-"السبت"
-],
-"Sunday": [
-"dimanche",
-"الأحد"
 ],
 "Mon": [
 "lun.",
@@ -5825,105 +5469,9 @@ window.LANGTEXT = {
 "dim.",
 "أحد"
 ],
-"Where are we?": [
-"Où en sommes-nous ?",
-"أين وصلنا؟"
-],
-"The chosen day": [
-"Le jour choisi",
-"اليوم المختار"
-],
-"Today": [
-"Aujourd'hui",
-"اليوم"
-],
-"Keep a copy": [
-"Garder une copie",
-"احتفظ بنسخة"
-],
-"The calendar is saved in this browser only. Save a copy from time to time, or to move it to another computer.": [
-"Le calendrier est enregistré seulement dans ce navigateur. Enregistre une copie de temps en temps, ou pour le déplacer vers un autre ordinateur.",
-"التقويم محفوظ في هذا المتصفح فقط. احفظ نسخة من حين لآخر، أو لنقله إلى حاسوب آخر."
-],
-"Save a copy": [
-"Enregistrer une copie",
-"احفظ نسخة"
-],
-"Open a copy": [
-"Ouvrir une copie",
-"افتح نسخة"
-],
-"Previous month": [
-"Mois précédent",
-"الشهر السابق"
-],
-"Next month": [
-"Mois suivant",
-"الشهر التالي"
-],
-"No class written yet. Click a day, choose the session, and say where you stopped.": [
-"Aucun cours noté pour le moment. Clique sur un jour, choisis la séance et indique où tu t'es arrêté.",
-"لم يُسجَّل أي درس بعد. انقر على يوم، واختر الحصة، وحدد أين توقفت."
-],
-"finished": [
-"terminée",
-"انتهت"
-],
-"✓ Finished": [
-"✓ Terminée",
-"✓ انتهت"
-],
-"✓ Session finished": [
-"✓ Séance terminée",
-"✓ انتهت الحصة"
-],
-"Change": [
-"Modifier",
-"عدّل"
-],
 "Delete": [
 "Supprimer",
 "احذف"
-],
-"Deleted.": [
-"Supprimé.",
-"تم الحذف."
-],
-"Saved.": [
-"Enregistré.",
-"تم الحفظ."
-],
-"Recap (session finished)": [
-"Récap (séance terminée)",
-"خلاصة (انتهت الحصة)"
-],
-"Example: repeat loops next time": [
-"Exemple : revoir les boucles la prochaine fois",
-"مثال: نراجع الحلقات في المرة القادمة"
-],
-"Change this class": [
-"Modifier ce cours",
-"عدّل هذا الدرس"
-],
-"Add another session": [
-"Ajouter une autre séance",
-"أضف حصة أخرى"
-],
-"What did you teach?": [
-"Qu'as-tu enseigné ?",
-"ماذا درّست؟"
-],
-"Session": [
-"Séance",
-"الحصة"
-],
-"I stopped at": [
-"Je me suis arrêté à",
-"توقفت عند"
-],
-"Note (optional)": [
-"Note (facultative)",
-"ملاحظة (اختيارية)"
 ],
 "Save": [
 "Enregistrer",
@@ -5932,18 +5480,6 @@ window.LANGTEXT = {
 "Cancel": [
 "Annuler",
 "إلغاء"
-],
-"This browser did not save it. Use “Save a copy” below, or open the page in a normal (not private) window.": [
-"Ce navigateur ne l'a pas enregistré. Utilise « Enregistrer une copie » plus bas, ou ouvre la page dans une fenêtre normale (pas privée).",
-"لم يحفظه هذا المتصفح. استعمل «احفظ نسخة» في الأسفل، أو افتح الصفحة في نافذة عادية (غير خاصة)."
-],
-"The copy is in your Downloads folder.": [
-"La copie est dans ton dossier Téléchargements.",
-"النسخة في مجلد التنزيلات."
-],
-"This file is not a calendar copy. Nothing was changed.": [
-"Ce fichier n'est pas une copie du calendrier. Rien n'a été modifié.",
-"هذا الملف ليس نسخة من التقويم. لم يتغير أي شيء."
 ],
 "Back": [
 "Retour",
@@ -5972,10 +5508,6 @@ window.LANGTEXT = {
 "Your document": [
 "Ton document",
 "مستندك"
-],
-"Type your homework here": [
-"Écris ton devoir ici",
-"اكتب واجبك المنزلي هنا"
 ],
 "Power cut!": [
 "Coupure de courant !",
@@ -6373,10 +5905,6 @@ window.LANGTEXT = {
 "Les objets : plusieurs maisons",
 "الكائنات: بيوت كثيرة"
 ],
-"Six students are enough here.": [
-"Six élèves suffisent ici.",
-"ستة تلاميذ يكفون هنا."
-],
 "new built an object. The plan did not change.": [
 "new a construit un objet. Le plan n'a pas changé.",
 "أنشأ new كائنًا. لم يتغير المخطط."
@@ -6756,10 +6284,6 @@ window.LANGTEXT = {
 "1 min: What was hard, what is next": [
 "1 min : Ce qui était difficile, et la suite",
 "دقيقة 1: ما كان صعبًا، وما التالي"
-],
-"Next student": [
-"Élève suivant",
-"التلميذ التالي"
 ],
 "Goal: Add a \"clear all\" button to my to-do list.": [
 "But : Ajoute un bouton \"tout effacer\" à ma liste de tâches.",
@@ -7681,14 +7205,6 @@ window.LANGTEXT = {
 "Vie réelle : du simple au réel",
 "من الواقع: من البسيط إلى الحقيقي"
 ],
-"11 blocks, 52 sessions of 2 hours. Every block has its own space with slides, real-life examples, a 3D model, live simulations and a PDF.": [
-"11 blocs, 52 séances de 2 heures. Chaque bloc a son propre espace avec des diapositives, des exemples de la vie réelle, un modèle 3D, des démonstrations et un PDF.",
-"11 وحدة و52 حصة من ساعتين. لكل وحدة فضاؤها الخاص: شرائح وأمثلة من الواقع ونموذج ثلاثي الأبعاد وعروض حية وملف PDF."
-],
-"Real life: before you show our examples, ask the students for one example from their own day.": [
-"Vie réelle : avant de montrer nos exemples, demande aux apprenants un exemple de leur propre journée.",
-"من الواقع: قبل عرض أمثلتنا، اطلب من المتعلمين مثالًا من يومهم."
-],
 "Remove": [
 "Enlever",
 "حذف"
@@ -7696,14 +7212,221 @@ window.LANGTEXT = {
 "Way to search": [
 "Façon de chercher",
 "طريقة البحث"
+],
+"Be the computer: act out “play a song” with objects on a table, then label a photo of a PC.": [
+"Sois l'ordinateur : joue « lancer une chanson » avec des objets sur une table, puis légende la photo d'un PC.",
+"كن أنت الحاسوب: مثّل «تشغيل أغنية» بأشياء على طاولة، ثم اكتب أسماء الأجزاء على صورة حاسوب."
+],
+"Build the folder that you will use for the whole course.": [
+"Crée le dossier que tu utiliseras pour tout le cours.",
+"أنشئ المجلد الذي ستستعمله طوال الدورة."
+],
+"Draw the trip of a web page. Then look at three links that you received: real or fake?": [
+"Dessine le voyage d'une page web. Puis regarde trois liens que tu as reçus : vrais ou faux ?",
+"ارسم رحلة صفحة ويب. ثم انظر إلى ثلاثة روابط وصلتك: حقيقية أم مزيفة؟"
+],
+"Write exact orders for a robot that makes a sandwich. Then obey your own words literally: where does it go wrong?": [
+"Écris des ordres exacts pour un robot qui prépare un sandwich. Puis suis tes propres mots à la lettre : où est-ce que ça se passe mal ?",
+"اكتب أوامر دقيقة لروبوت يحضّر شطيرة. ثم نفّذ كلماتك حرفيا: أين يقع الخطأ؟"
+],
+"Which program did you write last? What did each line do?": [
+"Quel programme as-tu écrit en dernier ? Que faisait chaque ligne ?",
+"ما آخر برنامج كتبته؟ ماذا كان يفعل كل سطر؟"
+],
+"Write the steps to fold a paper plane, then follow only your own words.": [
+"Écris les étapes pour plier un avion en papier, puis suis seulement tes propres mots.",
+"اكتب خطوات طي طائرة ورقية، ثم اتبع كلماتك فقط."
+],
+"Problem solving and checkpoint 1": [
+"Résolution de problèmes et bilan 1",
+"حل المسائل والمراجعة 1"
+],
+"Checkpoint 1: look back at sessions 7 to 11": [
+"Bilan 1 : revois les séances 7 à 11",
+"المراجعة 1: عد إلى الحصص من 7 إلى 11"
+],
+"Solve one problem with the method. Then answer the quizzes of sessions 7 to 11 again, from memory.": [
+"Résous un problème avec la méthode. Puis refais de mémoire les quiz des séances 7 à 11.",
+"حلّ مسألة واحدة بهذه الطريقة. ثم أعد من الذاكرة الاختبارات السريعة للحصص من 7 إلى 11."
+],
+"Rest. Check that Python still runs on your computer.": [
+"Repose-toi. Vérifie que Python marche toujours sur ton ordinateur.",
+"استرح. تأكد من أن Python ما زال يعمل على حاسوبك."
+],
+"Checkpoint 1: which idea was the hardest?": [
+"Bilan 1 : quelle idée était la plus difficile ?",
+"المراجعة 1: ما أصعب فكرة؟"
+],
+"Try both with a pile of books and a line of cups, then code undo and a ticket line.": [
+"Essaie les deux avec une pile de livres et une file de tasses, puis programme « annuler » et une file de tickets.",
+"جرّب الاثنين بكومة كتب وصف أكواب، ثم برمج التراجع وطابور التذاكر."
+],
+"People line up by height, swapping two neighbours at a time.": [
+"Des gens se rangent par taille, en échangeant deux voisins à la fois.",
+"يصطف الناس حسب الطول، بتبديل جارين في كل مرة."
+],
+"Line up 6 books by height, swapping only neighbours. Count the swaps, then code bubble sort.": [
+"Range 6 livres par taille en échangeant seulement des voisins. Compte les échanges, puis programme le tri à bulles.",
+"رتّب 6 كتب حسب الطول بتبديل الجيران فقط. عدّ التبديلات، ثم برمج الترتيب الفقاعي."
+],
+"Files, mini project, checkpoint 2": [
+"Fichiers, mini-projet, bilan 2",
+"الملفات، مشروع صغير، المراجعة 2"
+],
+"Checkpoint 2; one picture each of a tree and a graph": [
+"Bilan 2 ; une image d'un arbre et une image d'un graphe",
+"المراجعة 2؛ صورة لشجرة وصورة لمبيان (graph)"
+],
+"Answer the quizzes of sessions 13 to 23 again, then start the contact manager that saves its data.": [
+"Refais les quiz des séances 13 à 23, puis commence le gestionnaire de contacts qui enregistre ses données.",
+"أعد الاختبارات السريعة للحصص من 13 إلى 23، ثم ابدأ مدير جهات الاتصال الذي يحفظ بياناته."
+],
+"Which sort compares two neighbours?": [
+"Quel tri compare deux voisins ?",
+"أي ترتيب يقارن بين جارين؟"
+],
+"Open your contact manager. What can it do?": [
+"Ouvre ton gestionnaire de contacts. Que sait-il faire ?",
+"افتح مدير جهات الاتصال. ماذا يستطيع أن يفعل؟"
+],
+"Build a registration form for a sports club, and a table of its opening times.": [
+"Crée un formulaire d'inscription pour un club de sport, et un tableau de ses horaires.",
+"أنشئ استمارة تسجيل لناد رياضي وجدولا لأوقات فتحه."
+],
+"Stricter than Python, and now you are ready for rules.": [
+"Plus strict que Python, et maintenant tu es prêt pour les règles.",
+"أكثر صرامة من Python، وأنت الآن مستعد للقواعد."
+],
+"Open your to-do list. Which line saves the tasks?": [
+"Ouvre ta liste de tâches. Quelle ligne enregistre les tâches ?",
+"افتح قائمة مهامك. أي سطر يحفظ المهام؟"
+],
+"Memory, pointers and checkpoint 3": [
+"Mémoire, pointeurs et bilan 3",
+"الذاكرة والمؤشرات والمراجعة 3"
+],
+"Checkpoint 3: web, Java and C++": [
+"Bilan 3 : le web, Java et C++",
+"المراجعة 3: الويب و Java و C++"
+],
+"A first look at pointers: one drawing, one program. Then answer the quizzes of sessions 25 to 39 again.": [
+"Un premier regard sur les pointeurs : un dessin, un programme. Puis refais les quiz des séances 25 à 39.",
+"نظرة أولى على المؤشرات: رسم واحد وبرنامج واحد. ثم أعد الاختبارات السريعة للحصص من 25 إلى 39."
+],
+"The example goes inside main.": [
+"L'exemple se place à l'intérieur de main.",
+"يوضع المثال داخل main."
+],
+"First, in the terminal: python -m pip install flask": [
+"D'abord, dans le terminal : python -m pip install flask",
+"أولا، في الطرفية: python -m pip install flask"
+],
+"Choose one framework and open its official site. Write three things: its language, what it is for, who uses it.": [
+"Choisis un framework et ouvre son site officiel. Écris trois choses : son langage, à quoi il sert, qui l'utilise.",
+"اختر إطار عمل واحدا وافتح موقعه الرسمي. اكتب ثلاثة أشياء: لغته، وفيم يُستعمل، ومن يستعمله."
+],
+"Free models change often. Run /models in OpenCode, choose one and read its terms (data use, age limit). On Windows, the OpenCode documentation recommends WSL. Official site: opencode.ai": [
+"Les modèles gratuits changent souvent. Lance /models dans OpenCode, choisis un modèle et lis ses conditions (utilisation des données, âge minimum). Sur Windows, la documentation d'OpenCode recommande WSL. Site officiel : opencode.ai",
+"النماذج المجانية تتغير كثيرا. شغّل /models في OpenCode، واختر نموذجا واقرأ شروطه (استعمال البيانات، الحد الأدنى للسن). على Windows، توصي وثائق OpenCode باستعمال WSL. الموقع الرسمي: opencode.ai"
+],
+"Send two different requests for the same job, and compare the results.": [
+"Envoie deux demandes différentes pour le même travail, et compare les résultats.",
+"أرسل طلبين مختلفين للعمل نفسه وقارن النتائج."
+],
+"Finish a project that you can explain line by line.": [
+"Terminer un projet que tu peux expliquer ligne par ligne.",
+"إنهاء مشروع تستطيع شرحه سطرا بسطر."
+],
+"Choose your own hard topics": [
+"Choisis tes sujets difficiles",
+"اختر المواضيع الصعبة عليك"
+],
+"Choose three topics that were hard. For each one: read it again, predict an example, then write a small program.": [
+"Choisis trois sujets difficiles. Pour chacun : relis, prévois un exemple, puis écris un petit programme.",
+"اختر ثلاثة مواضيع صعبة. لكل موضوع: أعد القراءة، توقّع نتيجة مثال، ثم اكتب برنامجا صغيرا."
+],
+"Explain one topic aloud, as if to a friend.": [
+"Explique un sujet à voix haute, comme à un ami.",
+"اشرح موضوعا بصوت عال كأنك تشرحه لصديق."
+],
+"Only reading again. You remember what you write yourself.": [
+"Seulement relire. On retient ce qu'on écrit soi-même.",
+"الاكتفاء بإعادة القراءة. تتذكر ما تكتبه بنفسك."
+],
+"Bug hunt: repair one broken program in each language.": [
+"Chasse aux bugs : répare un programme cassé dans chaque langage.",
+"صيد الأخطاء: أصلح برنامجا معطّلا بكل لغة."
+],
+"Finish your project": [
+"Termine ton projet",
+"أكمل مشروعك"
+],
+"Prepare a short demo": [
+"Prépare une courte démonstration",
+"حضّر عرضا قصيرا"
+],
+"Work on your project, then show it aloud once, as if someone were watching.": [
+"Travaille sur ton projet, puis présente-le une fois à voix haute, comme si quelqu'un regardait.",
+"اعمل على مشروعك، ثم قدّمه مرة بصوت عال كأن أحدا يشاهدك."
+],
+"Do your demo again with a watch: 5 minutes.": [
+"Refais ta démonstration avec une montre : 5 minutes.",
+"أعد عرضك مع ساعة: 5 دقائق."
+],
+"Show your project": [
+"Montre ton projet",
+"اعرض مشروعك"
+],
+"Five minutes are enough": [
+"Cinq minutes suffisent",
+"خمس دقائق تكفي"
+],
+"Choose your next step": [
+"Choisis ta prochaine étape",
+"اختر خطوتك القادمة"
+],
+"Show your project to a friend or your family, or record a video. Ask for one question and one idea.": [
+"Montre ton projet à un ami ou à ta famille, ou enregistre une vidéo. Demande une question et une idée.",
+"اعرض مشروعك على صديق أو على عائلتك، أو سجّل فيديو. اطلب سؤالا واحدا وفكرة واحدة."
+],
+"Put your project on GitHub with a short README.": [
+"Mets ton projet sur GitHub avec un court README.",
+"ضع مشروعك على GitHub مع ملف README قصير."
+],
+"Starting with the code. Show the app working first.": [
+"Commencer par le code. Montre d'abord l'application qui marche.",
+"البدء بالشفرة. اعرض أولا التطبيق وهو يعمل."
+],
+"What will you show first?": [
+"Que vas-tu montrer en premier ?",
+"ماذا ستعرض أولا؟"
+],
+"Practise more": [
+"Encore un exercice",
+"تمرين إضافي"
+],
+"Your task": [
+"Ta mission",
+"مهمتك"
+],
+"11 blocks, 52 sessions. Every block has real-life examples, a 3D model, live simulations, exercises and a PDF.": [
+"11 blocs, 52 séances. Chaque bloc a des exemples de la vie réelle, un modèle 3D, des démonstrations, des exercices et un PDF.",
+"11 وحدة و52 حصة. في كل وحدة أمثلة من الواقع ونموذج ثلاثي الأبعاد وعروض حية وتمارين وملف PDF."
+],
+"Type your text here": [
+"Écris ton texte ici",
+"اكتب نصك هنا"
+],
+"Six objects are enough here.": [
+"Six objets suffisent ici.",
+"ستة كائنات تكفي هنا."
+],
+"A small guest book for a hotel": [
+"Un petit livre d'or pour un hôtel",
+"سجل زوار صغير لفندق"
 ]
 },
 "patterns": [
-[
-"^Continue: session (\\d+), (Start|Words|Learn|Example|Live show|Quiz|Practise|Recap)$",
-"Continuer : séance $1, $T2",
-"تابع: الحصة $1، $T2"
-],
 [
 "^Continue: session (\\d+)$",
 "Continuer : séance $1",
@@ -7713,11 +7436,6 @@ window.LANGTEXT = {
 "^(\\d+) of (\\d+) sessions done$",
 "$1 séances faites sur $2",
 "أُنجزت $1 من $2 حصة"
-],
-[
-"^(\\d+) of (\\d+) sessions finished$",
-"$1 séances terminées sur $2",
-"انتهت $1 من $2 حصة"
 ],
 [
 "^(\\d+) sessions done$",
@@ -7750,21 +7468,6 @@ window.LANGTEXT = {
 "$1. $T2 | $T3"
 ],
 [
-"^Session (\\d+), test day$",
-"Séance $1, jour de test",
-"الحصة $1، يوم الاختبار"
-],
-[
-"^Session (\\d+), (.+): finished$",
-"Séance $1, $T2 : terminée",
-"الحصة $1، $T2: انتهت"
-],
-[
-"^Session (\\d+), (.+): stopped at (Start|Words|Learn|Example|Live show|Quiz|Practise|Recap)$",
-"Séance $1, $T2 : arrêtée à « $T3 »",
-"الحصة $1، $T2: توقفت عند «$T3»"
-],
-[
 "^Session (\\d+): (.+)$",
 "Séance $1 : $T2",
 "الحصة $1: $T2"
@@ -7785,26 +7488,6 @@ window.LANGTEXT = {
 "$1 دقيقة"
 ],
 [
-"^Teacher notes, session (\\d+)$",
-"Notes du professeur, séance $1",
-"ملاحظات الأستاذ، الحصة $1"
-],
-[
-"^Ask first: (.+)$",
-"Demander d'abord : $T1",
-"اسأل أولًا: $T1"
-],
-[
-"^Typical mistake: (.+)$",
-"Erreur typique : $T1",
-"خطأ شائع: $T1"
-],
-[
-"^Fast students: (.+)$",
-"Élèves rapides : $T1",
-"التلاميذ السريعون: $T1"
-],
-[
 "^Photo: (.+), Public domain, Wikimedia Commons$",
 "Photo : $1, domaine public, Wikimedia Commons",
 "صورة: $1، ملك عام، Wikimedia Commons"
@@ -7813,71 +7496,6 @@ window.LANGTEXT = {
 "^Photo: (.+), (CC BY[^,]*), Wikimedia Commons$",
 "Photo : $1, $2, Wikimedia Commons",
 "صورة: $1، $2، Wikimedia Commons"
-],
-[
-"^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) 1 (January|February|March|April|May|June|July|August|September|October|November|December) (\\d{4})$",
-"$T1 1er $T2 $3",
-"$T1 1 $T2 $3"
-],
-[
-"^(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) (\\d{1,2}) (January|February|March|April|May|June|July|August|September|October|November|December) (\\d{4})$",
-"$T1 $2 $T3 $4",
-"$T1 $2 $T3 $4"
-],
-[
-"^(January|February|March|April|May|June|July|August|September|October|November|December) (\\d{4})$",
-"$T1 $2",
-"$T1 $2"
-],
-[
-"^Last class: ((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) [0-9]{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) [0-9]{4})$",
-"Dernier cours : $T1",
-"آخر درس: $T1"
-],
-[
-"^((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) [0-9]{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) [0-9]{4}), no class$",
-"$T1, pas de cours",
-"$T1، لا يوجد درس"
-],
-[
-"^((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) [0-9]{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) [0-9]{4}): (session \\d+ .+)$",
-"$T1 : $T2",
-"$T1: $T2"
-],
-[
-"^(session \\d+ (?:finished|stopped at (?:Start|Words|Learn|Example|Live show|Quiz|Practise|Recap))), (session \\d+ .+)$",
-"$T1, $T2",
-"$T1، $T2"
-],
-[
-"^session (\\d+) finished$",
-"séance $1 terminée",
-"الحصة $1 انتهت"
-],
-[
-"^session (\\d+) stopped at (Start|Words|Learn|Example|Live show|Quiz|Practise|Recap)$",
-"séance $1 arrêtée à « $T2 »",
-"الحصة $1 توقفت عند «$T2»"
-],
-[
-"^Stopped at: (Start|Words|Learn|Example|Live show|Quiz|Practise|Recap)$",
-"Arrêtée à : $T1",
-"توقفت عند: $T1"
-],
-[
-"^Delete session (\\d+) from ((?:Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday) [0-9]{1,2} (?:January|February|March|April|May|June|July|August|September|October|November|December) [0-9]{4})\\?$",
-"Supprimer la séance $1 du $T2 ?",
-"هل تريد حذف الحصة $1 من يوم $T2؟"
-],
-[
-"^Replace the calendar on this computer with the copy \\((\\d+) classes\\)\\?$",
-"Remplacer le calendrier de cet ordinateur par la copie ($1 cours) ?",
-"هل تريد استبدال تقويم هذا الحاسوب بالنسخة (عدد الدروس: $1)؟"
-],
-[
-"^(\\d+) classes opened from the copy\\.$",
-"Cours ouverts depuis la copie : $1.",
-"عدد الدروس المفتوحة من النسخة: $1."
 ],
 [
 "^Step (\\d+) of (\\d+)$",

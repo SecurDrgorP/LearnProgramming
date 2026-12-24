@@ -22,7 +22,7 @@ window.BLOCK = {
    "example": "#include <iostream>\nusing namespace std;\n\nint main() {\n  double a, b;\n  cout << \"Two numbers: \";\n  cin >> a >> b;\n  cout << a + b << endl;\n  return 0;\n}",
    "output": "Two numbers: 2 3\n5",
    "practise": "Build a simple calculator with four operations.",
-   "homework": "Write the pass or fail program in C++.",
+   "more": "Write the pass or fail program in C++.",
    "ask": "What does private do?",
    "extra": "Choose the operation with switch.",
    "mistake": "Mixing up << and >>. Arrows show where the data goes.",
@@ -100,7 +100,7 @@ window.BLOCK = {
    "example": "#include <iostream>\n#include <vector>\nusing namespace std;\n\nint highest(vector<int> v) {\n  int best = v[0];\n  for (int x : v) if (x > best) best = x;\n  return best;\n}\nint main() { cout << highest({12, 17, 9}); }",
    "output": "17",
    "practise": "Find the highest mark, then the average.",
-   "homework": "Count how many marks are above 10.",
+   "more": "Count how many marks are above 10.",
    "ask": "cin or cout: which one reads?",
    "extra": "Sort the vector with std::sort.",
    "mistake": "Reading past the end: C++ does not warn you.",
@@ -167,19 +167,19 @@ window.BLOCK = {
   },
   {
    "n": 40,
-   "title": "Memory, pointers and test 3",
+   "title": "Memory, pointers and checkpoint 3",
    "icon": "📍",
    "picture": "A house has a value inside and an address on the door.",
    "teach": [
     "Every variable lives at an address in RAM",
     "&x gives the address, *p goes to it",
-    "45-minute test on web, Java and C++"
+    "Checkpoint 3: web, Java and C++"
    ],
    "lang": "C++",
    "example": "int x = 5;\nint* p = &x;      // address of x\n\ncout << p  << endl;  // like 0x7ffe...\ncout << *p << endl;  // 5\n\n*p = 9;\ncout << x << endl;   // 9",
    "output": "0x7ffe...   (a different address each time)\n5\n9",
-   "practise": "A first look at pointers (one drawing, one program), then test 3 (45 minutes).",
-   "homework": "List the topics you want to revise.",
+   "practise": "A first look at pointers: one drawing, one program. Then answer the quizzes of sessions 25 to 39 again.",
+   "more": "List the topics you want to revise.",
    "ask": "Remember the table in the kitchen: what is RAM?",
    "extra": "Draw memory boxes for x, p and *p.",
    "mistake": "Going too deep. A first look is enough for beginners.",
@@ -227,8 +227,7 @@ window.BLOCK = {
      "img": "s40-4.png"
     }
    ],
-   "test": true,
-   "note": "Test day: use the 45 minutes of practice for the test on web, Java and C++. The example goes inside main."
+   "note": "The example goes inside main."
   }
  ],
  "next": {

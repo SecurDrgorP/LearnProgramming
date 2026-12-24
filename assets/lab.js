@@ -86,6 +86,22 @@ function kind(lang, code) {
   return null;
 }
 
+/* Forget the saved code whose name starts like this */
+function forget(start) { Object.keys(saved()).forEach(function (k) { if (k.indexOf(start) === 0) keep(k, null); }); }
+/* An error in simple words: { line, text } */
+function explain(msg) {
+  var m = /on line (\d+)/.exec(msg), k = HELP.filter(function (x) { return x[0].test(msg); })[0];
+  return { line: m && m[1], text: k ? k[1] : T('Read the message, then look at the line it names.', 'Lis le message, puis regarde la ligne indiquée.', 'اقرأ الرسالة ثم انظر إلى السطر المذكور.') };
+}
+/* Run Python without showing it, and type these answers. Gives { out: printed text, asked: number of questions, err: message or null } */
+function test(code, answers) {
+  var out = '', asked = 0;
+  return python().then(function () {
+    setup(function (t) { out += t; }, function () { return answers[asked++] || ''; }); Sk.execStart = Date.now();
+    return Sk.misceval.asyncToPromise(function () { return Sk.importMainWithBody('<stdin>', false, code, true); }).then(function () { return null; }, function (e) { return e && e.toString ? e.toString() : String(e); });
+  }).then(function (err) { return { out: out, asked: asked, given: answers, err: err }; });
+}
+
 /* o: { kind: 'py' or 'js', code: the first text, key: name for saving, rows } */
 function lab(box, o) {
   var run = 0, worker = null, guard = null, waiting = null, was = saved()[o.key];
@@ -107,9 +123,9 @@ function lab(box, o) {
   function busy(b) { go.disabled = b; halt.disabled = !b; }
   function stop() { run++; clearTimeout(guard); if (worker) { worker.terminate(); worker = null; } if (waiting) { waiting.remove(); waiting = null; } busy(false); }
   function fail(msg) {
-    var m = /on line (\d+)/.exec(msg), t = msg.replace(/^ExternalError: /, '').replace("cannot concatenate 'str' and 'int' objects", 'can only concatenate str (not "int") to str'), k = HELP.filter(function (x) { return x[0].test(msg); })[0];
+    var t = msg.replace(/^ExternalError: /, '').replace("cannot concatenate 'str' and 'int' objects", 'can only concatenate str (not "int") to str'), x = explain(msg);
     add(out, h('span', { class: 'laberr' }, (out.textContent && !/\n$/.test(out.textContent) ? '\n' : '') + t)); out.scrollTop = out.scrollHeight;
-    tip.hidden = false; clear(tip); add(tip, [m ? h('b', {}, T('Line ', 'Ligne ', 'السطر ') + m[1] + '. ') : '', k ? k[1] : T('Read the message, then look at the line it names.', 'Lis le message, puis regarde la ligne indiquée.', 'اقرأ الرسالة ثم انظر إلى السطر المذكور.')]);
+    tip.hidden = false; clear(tip); add(tip, [x.line ? h('b', {}, T('Line ', 'Ligne ', 'السطر ') + x.line + '. ') : '', x.text]);
   }
   function end() { if (!out.textContent) print(T('(The program ended and showed nothing. Did you forget to print?)', '(Le programme est fini et n\'a rien affiché. As-tu oublié print ?)', '(انتهى البرنامج ولم يعرض شيئا. هل نسيت print؟)')); busy(false); }
   function question(p, mine) {
@@ -138,5 +154,5 @@ function lab(box, o) {
   add(box, h('div', { class: 'lab' }, h('div', { class: 'labgrid' }, area, out), tip, h('div', { class: 'controls' }, go, halt, again, h('span', { class: 'stepnum' }, 'Ctrl + Enter'))));
   return stop;
 }
-window.LAB = { open: lab, kind: kind };
+window.LAB = { open: lab, kind: kind, test: test, explain: explain, forget: forget };
 })();

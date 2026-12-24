@@ -73,7 +73,7 @@ S.flow = function (box, c) {
 /* RAM, disk and a power cut */
 S.power = function (box) {
   var ram = '', disk = '', on = true, msg = say('Type a sentence. Then try a power cut before you save.');
-  var ta = h('textarea', { rows: 2, 'aria-label': 'Your document', placeholder: 'Type your homework here', oninput: function () { ram = ta.value; draw(); } });
+  var ta = h('textarea', { rows: 2, 'aria-label': 'Your document', placeholder: 'Type your text here', oninput: function () { ram = ta.value; draw(); } });
   var R = h('div', { class: 'node wide' }), D = h('div', { class: 'node wide' });
   var cut = btn('Power cut!', function () {
     on = !on;

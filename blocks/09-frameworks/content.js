@@ -22,7 +22,7 @@ window.BLOCK = {
    "example": "git init\ngit add .\ngit commit -m \"My portfolio\"\ngit branch -M main\ngit remote add origin ADDRESS\ngit push -u origin main",
    "output": "",
    "practise": "Put your portfolio on GitHub.",
-   "homework": "Change one line and make a second commit.",
+   "more": "Change one line and make a second commit.",
    "ask": "What does the & sign give in C++?",
    "extra": "Publish the portfolio with GitHub Pages.",
    "mistake": "Forgetting git add before git commit.",
@@ -85,7 +85,7 @@ window.BLOCK = {
    "example": "from flask import Flask\napp = Flask(__name__)\n\n@app.route(\"/\")\ndef home():\n    return \"<h1>Welcome</h1>\"\n\n@app.route(\"/about\")\ndef about():\n    return \"<p>About us</p>\"",
    "output": "http://127.0.0.1:5000/  shows  Welcome\nhttp://127.0.0.1:5000/about  shows  About us",
    "practise": "Build a two-page website that runs on your computer (python -m flask run).",
-   "homework": "Add a third page, “Contact”.",
+   "more": "Add a third page, “Contact”.",
    "ask": "What is a commit?",
    "extra": "Use a template with a variable: Hello, name.",
    "mistake": "The file must be named app.py, or tell Flask its name.",
@@ -138,7 +138,7 @@ window.BLOCK = {
      "img": "s42-5.png"
     }
    ],
-   "note": "Before class: python -m pip install flask"
+   "note": "First, in the terminal: python -m pip install flask"
   },
   {
    "n": 43,
@@ -154,7 +154,7 @@ window.BLOCK = {
    "example": "db = sqlite3.connect(\"guests.db\")\ndb.execute(\n  \"CREATE TABLE IF NOT EXISTS msg(txt)\")\ndb.execute(\n  \"INSERT INTO msg VALUES (?)\", (text,))\ndb.commit()\nrows = db.execute(\n  \"SELECT txt FROM msg\").fetchall()",
    "output": "rows holds every message, for example  [(\"Hello from Sara\",)]",
    "practise": "Build the guest book: write a message, see all messages.",
-   "homework": "Add the name and the date to each message.",
+   "more": "Add the name and the date to each message.",
    "ask": "What does a route do?",
    "extra": "Add a delete button.",
    "mistake": "Forgetting commit(): the message disappears.",
@@ -217,8 +217,8 @@ window.BLOCK = {
    "lang": "Which one for what?",
    "example": "interactive web pages -> React\ncompany services      -> Spring Boot\ndesktop software      -> Qt\nsmall sites, learning -> Flask",
    "output": "",
-   "practise": "Teacher demonstration, then each group presents one framework.",
-   "homework": "Choose your final project idea. Write 5 lines.",
+   "practise": "Choose one framework and open its official site. Write three things: its language, what it is for, who uses it.",
+   "more": "Choose your final project idea. Write 5 lines.",
    "ask": "Why do we use ? in SQL?",
    "extra": "Find a well-known app made with one of them.",
    "mistake": "Trying to learn all of them. One is enough to start.",
@@ -271,7 +271,7 @@ window.BLOCK = {
       0
      ],
      [
-      "A small guest book for a class",
+      "A small guest book for a hotel",
       3
      ]
     ]

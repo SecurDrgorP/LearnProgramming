@@ -21,12 +21,11 @@ def read(f):
 TEXT = read(ROOT / 'assets' / 'lang-text.js')['exact']
 X = 0  # 0 English, 1 French, 2 Arabic
 LABELS = {
- 'Result': ('Résultat', 'النتيجة'), 'Session': ('Séance', 'الحصة'), ' (test day)': (' (jour de test)', ' (يوم الاختبار)'), 'New words': ('Mots nouveaux', 'كلمات جديدة'), 'Three ideas': ('Trois idées', 'ثلاث أفكار'),
- 'Example': ('Exemple', 'مثال'), 'Your turn': ('À toi', 'دورك'), 'Challenge': ('Défi', 'تحدٍّ'), 'Homework': ('Devoir', 'واجب منزلي'), 'Watch out': ('Attention', 'انتبه'), 'Quick quiz': ('Quiz rapide', 'اختبار سريع'),
+ 'Result': ('Résultat', 'النتيجة'), 'Session': ('Séance', 'الحصة'), 'New words': ('Mots nouveaux', 'كلمات جديدة'), 'Three ideas': ('Trois idées', 'ثلاث أفكار'),
+ 'Example': ('Exemple', 'مثال'), 'Your turn': ('À toi', 'دورك'), 'Challenge': ('Défi', 'تحدٍّ'), 'Practise more': ('Encore un exercice', 'تمرين إضافي'), 'Good to know': ('Bon à savoir', 'معلومة مفيدة'), 'Watch out': ('Attention', 'انتبه'), 'Quick quiz': ('Quiz rapide', 'اختبار سريع'),
  'Real life: from simple to real': ('Vie réelle : du simple au réel', 'من الواقع: من البسيط إلى الحقيقي'), 'Simple': ('Simple', 'بسيط'), 'Every day': ('Au quotidien', 'من الحياة اليومية'), 'Real case': ('Cas réel', 'حالة حقيقية'), 'Look at this': ('Observe bien', 'لاحظ هذا'),
- 'Block {0}, sessions {1} to {2}': ('Bloc {0}, séances {1} à {2}', 'الوحدة {0}، الحصص من {1} إلى {2}'), 'At the end': ('À la fin', 'في النهاية'), 'Teacher page': ('Page du professeur', 'صفحة الأستاذ'),
- 'Remove this page before you give the PDF to students. Each session: 10 min review, 25 learn, 20 watch, 10 break, 45 practise, 10 recap.': ('Enlève cette page avant de donner le PDF aux apprenants. Chaque séance : 10 min de révision, 25 pour apprendre, 20 pour observer, 10 de pause, 45 pour s’exercer, 10 de récap.', 'احذف هذه الصفحة قبل إعطاء ملف PDF للمتعلمين. كل حصة: 10 دقائق مراجعة، 25 تعلّم، 20 مشاهدة، 10 استراحة، 45 تدرّب، 10 خلاصة.'),
- 'First question, quiz answers and notes': ('Première question, réponses du quiz et notes', 'السؤال الأول وأجوبة الاختبار السريع والملاحظات'), 'Ask first': ('Question de départ', 'سؤال البداية'), 'Quiz answers': ('Réponses du quiz', 'أجوبة الاختبار'), 'Note': ('Note', 'ملاحظة'), 'block': ('bloc', 'الوحدة'),
+ 'Block {0}, sessions {1} to {2}': ('Bloc {0}, séances {1} à {2}', 'الوحدة {0}، الحصص من {1} إلى {2}'), 'At the end': ('À la fin', 'في النهاية'),
+ 'Try the quizzes before you look here.': ('Essaie les quiz avant de regarder ici.', 'جرّب الاختبارات قبل أن تنظر هنا.'), 'Quiz answers': ('Réponses du quiz', 'أجوبة الاختبار'), 'block': ('bloc', 'الوحدة'),
 }
 def L(s): return LABELS[s][X - 1] if X else s
 def C(): return chr(160) + ':' if X == 1 else ':'
@@ -66,21 +65,21 @@ def session(b, s):
         o = opts[:]; rnd.shuffle(o)
         quiz += f'<div class="q"><b>{i}. {E(T(q))}</b><br>' + ' '.join(f'<span><i class="box"></i>{E(T(x))}</span>' for x in o) + '</div>'
     res = f'<div class="res"><b>{L("Result")}</b>{pre(T(s["output"]), T(s["output"]) != s["output"])}</div>' if s['output'] else ''
-    test = L(' (test day)') if s.get('test') else ''
-    return f'''<section class="s"><div class="head"><img src="assets/icons/session-{s["n"]}.png" alt=""><div><p>{L("Session")} {s["n"]}{test}</p><h2>{E(T(s["title"]))}</h2></div></div>
+    note = f'<p class="see"><b>{L("Good to know")}{C()}</b> {E(T(s["note"]))}</p>' if s.get('note') else ''
+    return f'''<section class="s"><div class="head"><img src="assets/icons/session-{s["n"]}.png" alt=""><div><p>{L("Session")} {s["n"]}</p><h2>{E(T(s["title"]))}</h2></div></div>
 <p class="pic">{E(T(s["picture"]))}</p><h3>{L("New words")}</h3><div class="ws">{words(s)}</div><h3 class="nx">{L("Three ideas")}</h3><ol class="t">{"".join(f"<li>{E(T(t))}</li>" for t in s["teach"])}</ol>
 <h3>{L("Example")}{C()} {E(T(s["lang"]))}</h3><div class="code">{pre(T(s["example"]), T(s["example"]) != s["example"])}</div>{res}
-<div class="two"><div class="g"><h3>{L("Your turn")}</h3><p>{E(T(s["practise"]))}</p><p><b>{L("Challenge")}{C()}</b> {E(T(s["extra"]))}</p></div><div class="a"><h3>{L("Homework")}</h3><p>{E(T(s["homework"]))}</p><p><b>{L("Watch out")}{C()}</b> {E(T(s["mistake"]))}</p></div></div>
+<div class="two"><div class="g"><h3>{L("Your turn")}</h3><p>{E(T(s["practise"]))}</p><p><b>{L("Challenge")}{C()}</b> {E(T(s["extra"]))}</p></div><div class="a"><h3>{L("Practise more")}</h3><p>{E(T(s["more"]))}</p><p><b>{L("Watch out")}{C()}</b> {E(T(s["mistake"]))}</p></div></div>{note}
 <h3>{L("Quick quiz")}</h3>{quiz}{real(b['real'].get(str(s['n'])))}</section>'''
 def make(folder):
     b = read(folder / 'content.js'); ss = b['sessions']; b['real'] = read(folder / 'real.js') if (folder / 'real.js').exists() else {}
     cover = f'<section class="cover"><img src="assets/icons/block-{b["number"]}.png" alt=""><h1>{E(T(b["name"]))}</h1><p>{L("Block {0}, sessions {1} to {2}").format(b["number"], ss[0]["n"], ss[-1]["n"])}</p><p>{L("At the end")}{C()} {E(T(b["can"])[0].lower() + T(b["can"])[1:])}</p><ol>' + ''.join(f'<li><b>{s["n"]}</b>{E(T(s["title"]))}</li>' for s in ss) + '</ol></section>'
-    rows = ''.join(f'<tr><td><b>{s["n"]}</b></td><td>{E(T(s["ask"]))}</td><td>{"<br>".join(E(f"{i}. {T(q[1][0])}") for i, q in enumerate(s["quiz"], 1))}</td><td>{E(T(s.get("note", "")))}</td></tr>' for s in ss)
-    teacher = f'<section class="s"><h2>{L("Teacher page")}</h2><p>{L("Remove this page before you give the PDF to students. Each session: 10 min review, 25 learn, 20 watch, 10 break, 45 practise, 10 recap.")}</p><h3>{L("First question, quiz answers and notes")}</h3><table><tr><th></th><th style="width:30%">{L("Ask first")}</th><th style="width:30%">{L("Quiz answers")}</th><th>{L("Note")}</th></tr>{rows}</table></section>'
+    rows = ''.join(f'<tr><td><b>{s["n"]}</b></td><td>{E(T(s["title"]))}</td><td>{"<br>".join(E(f"{i}. {T(q[1][0])}") for i, q in enumerate(s["quiz"], 1))}</td></tr>' for s in ss)
+    answers = f'<section class="s"><h2>{L("Quiz answers")}</h2><p>{L("Try the quizzes before you look here.")}</p><table>{rows}</table></section>'
     css = CSS.replace('COLOR', b['color']).replace('FOOT', f'{L("block").capitalize()} {b["number"]}: {T(b["name"])}')
     css = css.replace('RTL{}', 'body{direction:rtl;font-family:Noto Sans Arabic,Noto Naskh Arabic,Segoe UI,Arial,sans-serif}pre{direction:ltr;text-align:left}pre.say{direction:rtl;text-align:right;font:10pt/1.5 Noto Sans Arabic,Noto Naskh Arabic,Segoe UI,Arial,sans-serif}ol.t{padding:0 6mm 0 0}.rl{border-left:0;border-right:1mm solid '+b['color']+';padding:0 4mm 0 0}td,th{text-align:right}.ws{display:block}.w{display:inline-block;vertical-align:top;width:86mm;margin:0 0 4mm 2mm}.q span{margin:0 0 0 6mm}.box{margin:0 0 0 1.5mm}' if X == 2 else '')
     code = ('en', 'fr', 'ar')[X]; out = folder / (b['pdf'].replace('.pdf', f'-{code}.pdf') if X else b['pdf'])
-    doc = HTML(string=f'<html lang="{code}" dir="{"rtl" if X == 2 else "ltr"}"><head><title>{E(T(b["name"]))}</title><style>{css}</style></head><body>{cover}{"".join(session(b, s) for s in ss)}{teacher}</body></html>', base_url=str(ROOT) + '/').render()
+    doc = HTML(string=f'<html lang="{code}" dir="{"rtl" if X == 2 else "ltr"}"><head><title>{E(T(b["name"]))}</title><style>{css}</style></head><body>{cover}{"".join(session(b, s) for s in ss)}{answers}</body></html>', base_url=str(ROOT) + '/').render()
     doc.write_pdf(out); print(out.name, len(doc.pages), 'pages for', len(ss), 'sessions')
 for f in sorted((ROOT / 'blocks').iterdir()):
     if (f / 'content.js').exists():

@@ -8,8 +8,3 @@ venv/
 .DS_Store
 Thumbs.db
 .env
-
-# The teacher's calendar stays on this computer
-/calendar.html
-/assets/calendar.js
-/assets/local.js

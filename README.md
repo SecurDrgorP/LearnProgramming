@@ -34,8 +34,8 @@ Windows may show a warning the first time, because the file comes from the inter
 | ⚡ 6. JavaScript | 29–33 | Make a web page react to the user. |
 | ☕ 7. Java | 34–37 | Understand types, classes and objects. |
 | ⚙️ 8. C++ | 38–40 | Understand compiled programs and take a first look at memory. |
-| 🏗️ 9. Frameworks (extra) | 41–44 | Build a small web app and share it on GitHub. |
-| 🤖 10. AI agents with OpenCode (extra) | 45–48 | Use an AI coding agent and check its work. |
+| 🏗️ 9. Frameworks | 41–44 | Build a small web app and share it on GitHub. |
+| 🤖 10. AI agents with OpenCode | 45–48 | Use an AI coding agent and check its work. |
 | 🎓 11. Revision and final project | 49–52 | Finish a project that you can explain line by line. |
 
 ## What helps you learn

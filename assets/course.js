@@ -6,7 +6,6 @@ window.COURSE = [
   "color": "#2f6fdb",
   "dir": "blocks/01-computer-and-hardware",
   "pdf": "Block-01-computer-and-hardware.pdf",
-  "extra": false,
   "from": 1,
   "to": 6,
   "sessions": [
@@ -43,7 +42,6 @@ window.COURSE = [
   "color": "#7a4fd0",
   "dir": "blocks/02-algorithms",
   "pdf": "Block-02-algorithms.pdf",
-  "extra": false,
   "from": 7,
   "to": 12,
   "sessions": [
@@ -80,7 +78,6 @@ window.COURSE = [
   "color": "#1b7f5a",
   "dir": "blocks/03-python-basics",
   "pdf": "Block-03-python-basics.pdf",
-  "extra": false,
   "from": 13,
   "to": 18,
   "sessions": [
@@ -117,7 +114,6 @@ window.COURSE = [
   "color": "#0b7a8a",
   "dir": "blocks/04-data-structures",
   "pdf": "Block-04-data-structures.pdf",
-  "extra": false,
   "from": 19,
   "to": 24,
   "sessions": [
@@ -154,7 +150,6 @@ window.COURSE = [
   "color": "#c04a1a",
   "dir": "blocks/05-html5-and-css",
   "pdf": "Block-05-html5-and-css.pdf",
-  "extra": false,
   "from": 25,
   "to": 28,
   "sessions": [
@@ -183,7 +178,6 @@ window.COURSE = [
   "color": "#806200",
   "dir": "blocks/06-javascript",
   "pdf": "Block-06-javascript.pdf",
-  "extra": false,
   "from": 29,
   "to": 33,
   "sessions": [
@@ -216,7 +210,6 @@ window.COURSE = [
   "color": "#b23a48",
   "dir": "blocks/07-java",
   "pdf": "Block-07-java.pdf",
-  "extra": false,
   "from": 34,
   "to": 37,
   "sessions": [
@@ -245,7 +238,6 @@ window.COURSE = [
   "color": "#3d5a80",
   "dir": "blocks/08-cpp",
   "pdf": "Block-08-cpp.pdf",
-  "extra": false,
   "from": 38,
   "to": 40,
   "sessions": [
@@ -270,7 +262,6 @@ window.COURSE = [
   "color": "#a13d8e",
   "dir": "blocks/09-frameworks",
   "pdf": "Block-09-frameworks.pdf",
-  "extra": true,
   "from": 41,
   "to": 44,
   "sessions": [
@@ -299,7 +290,6 @@ window.COURSE = [
   "color": "#4b3fbf",
   "dir": "blocks/10-ai-agents",
   "pdf": "Block-10-ai-agents.pdf",
-  "extra": true,
   "from": 45,
   "to": 48,
   "sessions": [
@@ -328,7 +318,6 @@ window.COURSE = [
   "color": "#925312",
   "dir": "blocks/11-revision-and-project",
   "pdf": "Block-11-revision-and-project.pdf",
-  "extra": false,
   "from": 49,
   "to": 52,
   "sessions": [

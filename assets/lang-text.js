@@ -7443,11 +7443,6 @@ window.LANGTEXT = {
 "الحصص المنجزة: $1"
 ],
 [
-"^Block (\\d+), sessions (\\d+)–(\\d+) \\(extra\\)$",
-"Bloc $1, séances $2–$3 (en plus)",
-"الوحدة $1، الحصص $2–$3 (إضافية)"
-],
-[
 "^Block (\\d+), sessions (\\d+)–(\\d+)$",
 "Bloc $1, séances $2–$3",
 "الوحدة $1، الحصص $2–$3"

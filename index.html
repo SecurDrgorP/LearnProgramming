@@ -21,5 +21,14 @@
 <script src="assets/bank.js"></script>
 <script src="assets/local.js"></script>
 <script src="assets/app.js"></script>
+<script>
+/* A phone that opens only this file cannot reach the assets folder: say so, instead of a white page */
+if (!window.UI || !window.LANG) document.getElementById('app').innerHTML =
+  '<div style="max-width:34em;margin:auto;padding:24px;font:18px/1.6 sans-serif">' +
+  '<h1>Programming, from zero</h1>' +
+  '<p>This page cannot find the other files of the course. On a phone, open the course from a web address (http). On a computer, extract the whole ZIP first, then open index.html.</p>' +
+  '<p lang="fr">Cette page ne trouve pas les autres fichiers du cours. Sur un téléphone, ouvre le cours avec une adresse web (http). Sur un ordinateur, extrais d\'abord tout le ZIP, puis ouvre index.html.</p>' +
+  '<p lang="ar" dir="rtl">لا تجد هذه الصفحة بقية ملفات الدرس. على الهاتف، افتح الدرس من عنوان ويب (http). على الحاسوب، استخرج ملف ZIP كاملا أولا ثم افتح index.html.</p></div>';
+</script>
 </body>
 </html>

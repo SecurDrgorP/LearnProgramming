@@ -22,13 +22,20 @@
 <script src="assets/local.js"></script>
 <script src="assets/app.js"></script>
 <script>
-/* A phone that opens only this file cannot reach the assets folder: say so, instead of a white page */
-if (!window.UI || !window.LANG) document.getElementById('app').innerHTML =
-  '<div style="max-width:34em;margin:auto;padding:24px;font:18px/1.6 sans-serif">' +
-  '<h1>Programming, from zero</h1>' +
-  '<p>This page cannot find the other files of the course. On a phone, open the course from a web address (http). On a computer, extract the whole ZIP first, then open index.html.</p>' +
-  '<p lang="fr">Cette page ne trouve pas les autres fichiers du cours. Sur un téléphone, ouvre le cours avec une adresse web (http). Sur un ordinateur, extrais d\'abord tout le ZIP, puis ouvre index.html.</p>' +
-  '<p lang="ar" dir="rtl">لا تجد هذه الصفحة بقية ملفات الدرس. على الهاتف، افتح الدرس من عنوان ويب (http). على الحاسوب، استخرج ملف ZIP كاملا أولا ثم افتح index.html.</p></div>';
+/* A phone that opens only this file cannot reach the assets folder: go to the same course online, or say what to do */
+if (!window.UI || !window.LANG) (function () {
+  var url = 'https://securdrgorp.github.io/LearnProgramming/', web = /^http/.test(location.protocol);
+  var a = '<p><a style="display:inline-block;padding:12px 20px;border-radius:10px;background:#f2a93b;color:#111827;font-weight:bold" href="' + url + '">';
+  document.getElementById('app').innerHTML = '<div style="max-width:34em;margin:auto;padding:24px;font:18px/1.6 sans-serif"><h1>Programming, from zero</h1>' + (web ?
+    '<p>The course did not load completely. Check your connection and load the page again. If it still fails, update your browser.</p>' +
+    '<p lang="fr">Le cours ne s\'est pas chargé complètement. Vérifie ta connexion et recharge la page. Si cela ne marche pas, mets ton navigateur à jour.</p>' +
+    '<p lang="ar" dir="rtl">لم يكتمل تحميل الدرس. تحقق من الاتصال وأعد تحميل الصفحة. إذا استمرت المشكلة فحدّث المتصفح.</p>' :
+    '<p>This file is alone, without the rest of the course. Open the course online:</p>' +
+    '<p lang="fr">Ce fichier est seul, sans le reste du cours. Ouvre le cours en ligne :</p>' +
+    '<p lang="ar" dir="rtl">هذا الملف وحده، دون بقية الدرس. افتح الدرس على الإنترنت:</p>' +
+    a + 'Open / Ouvrir / افتح</a></p><p>' + url + '</p>') + '</div>';
+  if (!web && navigator.onLine !== false) location.replace(url);
+})();
 </script>
 </body>
 </html>
